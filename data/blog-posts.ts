@@ -168,54 +168,60 @@ export const blogPosts: BlogPost[] = [
     `,
   },
   {
-    slug: 'public-liability-charity-events-nz',
-    title: 'Running a Charity Event? Here\'s What Your Public Liability Policy Needs to Cover',
-    excerpt: 'A charity gala, fun run, or community fair carries real public liability risk. Make sure your event is properly covered — because "it\'s for a good cause" won\'t pay a personal injury claim.',
-    date: '2026-03-25',
+    slug: "public-liability-charity-events-nz",
+    title: "Running a Charity Event? Here's What Your Public Liability Policy Needs to Cover",
+    excerpt: "A charity gala, fun run or community fair carries real public liability risk. What to check in your policy, the rules for rides and inflatables, and why \"it's for a good cause\" won't pay a personal injury claim.",
+    date: "2026-11-01",
     author: 'The CharityInsurance Crew',
-    readTime: '5 min read',
-    category: 'Event Cover',
-    image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1920&q=80',
+    readTime: "6 min read",
+    category: "Event Cover",
+    image: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1920&q=80",
     content: `
-<p>Charity events are where communities come together — they\'re also where things go wrong. A wet floor, a temporary structure that gives way, a car park incident, food that causes illness — the list of things that can happen at a public event is long, and the liability is real.</p>
+<p>Charity events are where communities come together, and they are also where things go wrong. A wet floor, a temporary structure that gives way, a car park incident or food that makes people ill: the list of things that can happen at a public event is long, and the liability is real.</p>
 
 <h2>The Starting Point: Does Your Policy Actually Cover Events?</h2>
-<p>Many charities assume their annual public liability policy automatically covers all events they run. This is not always the case. Key questions to ask your broker:</p>
+<p>Many charities assume their annual public liability policy automatically covers every event they run. That is not always the case. Key questions to ask your broker:</p>
 <ul>
 <li>Does the policy cover all events, or only events at your usual premises?</li>
 <li>Is there a maximum attendance limit above which events are excluded?</li>
 <li>Are external venues covered, or only premises you own or lease?</li>
-<li>Does the policy cover events with rides, amusements, or contractor-provided activities?</li>
-<li>Is food service (including food stalls or donated food) covered under the policy?</li>
+<li>Does the policy cover events with rides, amusements or contractor-provided activities?</li>
+<li>Is food service, including food stalls and donated food, covered under the policy?</li>
 </ul>
-<p>Each of these can be a gap. Each can be addressed in the policy — but only if you discuss it with your broker beforehand.</p>
+<p>Each of these can be a gap, and each can usually be addressed in the policy, but only if you discuss it with your broker beforehand.</p>
 
 <h2>Specific Risks at Charity Events</h2>
 
-<h3>Temporary Structures</h3>
-<p>Marquees, stages, bouncy castles, scaffolding — any temporary structure at your event must be set up by a competent person and inspected before use. If a structure fails and injures someone, you face a public liability claim. Some insurers require that temporary structures over a certain size be erected by certified contractors. Check your policy.</p>
+<h3>Rides, Inflatables and Temporary Structures</h3>
+<p>Marquees, stages, bouncy castles and scaffolding must be set up by a competent person and checked before use. If a structure fails and injures someone, you face a public liability claim, and some policies set conditions on who may erect larger temporary structures, so check your wording.</p>
+<p>Mechanical rides are regulated. WorkSafe's <a href="https://www.worksafe.govt.nz/topic-and-industry/amusement-devices" target="_blank" rel="noopener noreferrer">amusement devices</a> guidance explains that an owner must obtain a Certificate of Examination from an engineer, register the device with WorkSafe, and obtain a permit to operate from the local authority at least three days before use, with a new permit needed if the device is moved to a new site. WorkSafe advises event organisers to always use an operator who can demonstrate that the device is registered. Land-borne inflatables such as bouncy castles and inflatable slides do not meet the definition of an amusement device and do not need to be registered, but WorkSafe states that their operators still have duties under the Health and Safety at Work Act 2015.</p>
 
 <h3>Food and Product Liability</h3>
-<p>If your event serves food — whether prepared on-site, donated by a local bakery, or provided by external caterers — product liability risk exists. A case of food poisoning from your charity\'s sausage sizzle can trigger a claim against your organisation. Product liability is typically included in a comprehensive public liability policy, but verify this explicitly.</p>
+<p>If your event serves food, whether prepared on-site, donated by a local bakery or provided by external caterers, product liability risk exists. A case of food poisoning from a sausage sizzle can lead to a claim against your organisation. Product liability is typically included in a comprehensive public liability policy, but verify this explicitly. The Ministry for Primary Industries also sets rules on when fundraising food sales need to be registered under the Food Act 2014; our article on <a href="/blog/fundraising-food-stalls-food-act-rules/">food rules for fundraisers</a> sets them out.</p>
 
 <h3>Third-Party Contractors</h3>
-<p>If you\'re hiring entertainment, rides, food trucks, or security for your event, require that each contractor provides their own certificate of public liability insurance. If a ride operator\'s ride injures a patron, the primary claim may be against the ride operator — but claims may also be made against your organisation as event organiser. Ensure your policy covers your liability as organiser.</p>
+<p>If you are hiring entertainment, rides, food trucks or security for your event, ask each contractor for their own certificate of public liability insurance. If a ride injures a patron, the primary claim may be against the ride operator, but claims may also be made against your organisation as event organiser. Make sure your policy covers your liability as organiser.</p>
 
-<h3>Alcohol Service</h3>
-<p>Events serving alcohol carry specific liability. If you hold a liquor licence, your insurer should be informed. Claims arising from incidents involving intoxicated attendees can be complex. Some policies specifically exclude or restrict liquor liability — discuss this clearly with your broker.</p>
+<h3>Alcohol</h3>
+<p>Events where alcohol is sold need the right licence, so talk to your local council's alcohol licensing team early. Tell your insurer if alcohol will be sold or supplied. Claims arising from incidents involving intoxicated attendees can be complex, and some policies exclude or restrict liquor liability, so discuss it clearly with your broker.</p>
 
 <h3>Car Parks</h3>
-<p>Public areas adjacent to your event — including informal car parks — are often where incidents occur. Ensure your policy covers the full footprint of your event, not just your formal premises.</p>
+<p>Public areas next to your event, including informal car parks, are often where incidents occur. Make sure your policy covers the full footprint of your event, not just your formal premises.</p>
 
-<h2>What If You\'re Using Council or Other Venue Space?</h2>
-<p>When running an event in a public park, council venue, or third-party location, the venue operator will typically require you to provide a certificate of public liability insurance and may specify a minimum cover level ($2M, $5M, or $10M are common requirements). Your broker can issue the required certificate promptly once cover is confirmed.</p>
+<h2>Volunteers on the Day</h2>
+<p>WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/understanding-the-law/volunteers/volunteers-key-things-to-know/" target="_blank" rel="noopener noreferrer">volunteer guidance</a> distinguishes volunteer workers, who are treated as workers, from casual volunteers, who are treated as other persons at a workplace alongside visitors and customers. Organisations covered by the Health and Safety at Work Act 2015 must eliminate or minimise risks, provide information, training, instruction or supervision, and have an emergency plan. Organisations not covered by the Act still have a common law duty to take reasonable care of the people involved in their activities. A short briefing for event volunteers on exits, first aid and who is in charge goes a long way.</p>
+
+<h2>What If You Are Using Council or Other Venue Space?</h2>
+<p>When running an event in a public park, council venue or third-party location, the venue operator will often require a certificate of public liability insurance and may specify a minimum limit. Check the requirement early, because the limit you hold may not match it. Your broker can issue the certificate once cover is confirmed.</p>
 
 <h2>Event Cancellation: A Separate Risk</h2>
-<p>If your event is a major fundraiser and it has to be cancelled — due to extreme weather, venue damage, or an unforeseen circumstance — event cancellation insurance covers irrecoverable costs (booking fees, marketing expenditure, deposits). This is separate from public liability and worth considering for events with significant upfront financial commitment.</p>
+<p>If your event is a major fundraiser and it has to be cancelled because of extreme weather, venue damage or another unforeseen circumstance, event cancellation insurance can cover irrecoverable costs such as booking fees, marketing spend and deposits. This is separate from public liability and worth considering for events with significant upfront commitments.</p>
 
 <h2>Before Every Event: Talk to Your Broker</h2>
-<p>The simplest risk management step: call your broker before any significant event and confirm your cover. It takes minutes, and the alternative — discovering you\'re not covered after an incident — is far more costly in every sense.</p>
-    `,
+<p>The simplest risk management step is to contact your broker before any significant event and confirm your cover. It takes minutes, and the alternative, discovering you are not covered after an incident, is far more costly. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: WorkSafe, Amusement devices; WorkSafe, Volunteers: key things to know. Checked 1 November 2026.</em></p>
+`,
   },
   {
     slug: 'nz-charity-privacy-breach-what-to-do',
@@ -343,59 +349,63 @@ export const blogPosts: BlogPost[] = [
     `,
   },
   {
-    slug: 'church-insurance-nz-unique-risks',
-    title: 'Why Standard Insurance Doesn\'t Work for Churches — and What Does',
-    excerpt: 'Churches and faith communities conduct a far wider range of activities than a standard insurer expects. From counselling to food pantries, heritage buildings to childcare — here\'s how to get the right cover.',
-    date: '2026-02-10',
+    slug: "church-insurance-nz-unique-risks",
+    title: "Why Standard Insurance Doesn't Work for Churches, and What Does",
+    excerpt: "Churches and faith communities run a far wider range of activities than a standard insurer expects. From counselling to food pantries, heritage buildings to youth work, here is how to get the right cover.",
+    date: "2026-11-01",
     author: 'The CharityInsurance Crew',
-    readTime: '7 min read',
-    category: 'Sector Guides',
-    image: 'https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=1920&q=80',
+    readTime: "6 min read",
+    category: "Sector Guides",
+    image: "https://images.unsplash.com/photo-1438232992991-995b7058bbb3?auto=format&fit=crop&w=1920&q=80",
     content: `
-<p>A New Zealand church is rarely just a place of worship. Modern faith communities operate community meals, food pantries, counselling services, youth programmes, school chaplaincy, social housing, aged care, and more. Standard commercial insurance underwriters often don\'t fully understand this breadth — and policies that don\'t account for all activities create gaps.</p>
+<p>A church is rarely just a place of worship. Faith communities run community meals, food pantries, counselling, youth programmes, school chaplaincy, social housing, aged care and more. Insurers that do not understand this breadth can write policies that leave some of those activities uncovered.</p>
 
 <h2>The Breadth of What Churches Do</h2>
-<p>Consider a typical mid-sized urban church in New Zealand. In any given week it might be running:</p>
+<p>Consider a mid-sized urban church. In any given week it might be running:</p>
 <ul>
-<li>Sunday worship services with 200+ attendees</li>
-<li>A Tuesday community lunch for 50 people including homeless and at-risk individuals</li>
-<li>A Wednesday after-school programme for 30 primary-age children</li>
-<li>Thursday evening pastoral counselling sessions</li>
-<li>A Friday night youth group for 40 teenagers</li>
-<li>Volunteer transport of elderly congregation members to appointments</li>
+<li>Sunday worship services with a large congregation</li>
+<li>A weekday community lunch that welcomes people who are homeless or at risk</li>
+<li>An after-school programme for primary-age children</li>
+<li>Evening pastoral counselling sessions</li>
+<li>A Friday night youth group</li>
+<li>Volunteer transport of older members of the congregation to appointments</li>
 </ul>
-<p>Each of these activities carries a distinct risk profile. A standard commercial property and liability policy designed for a retail business will not adequately cover this range of activities.</p>
+<p>Each of these activities carries a distinct risk profile. A property and liability policy designed for a retail business will not adequately cover this range, and a church policy written years ago may not reflect what the church does now.</p>
 
 <h2>Key Covers for Faith Communities</h2>
 
-<h3>Property — Including Heritage Buildings</h3>
-<p>Many New Zealand churches occupy heritage or historic buildings. These require specialist attention because:</p>
+<h3>Property, Including Heritage Buildings</h3>
+<p>Many churches occupy heritage or historic buildings. These need specialist attention because:</p>
 <ul>
-<li>Rebuild costs for heritage structures are significantly higher than modern construction</li>
-<li>Period-appropriate materials, craftsmanship, and architectural elements must be reinstated</li>
-<li>Standard replacement cost calculations are almost always insufficient</li>
+<li>Rebuild costs for heritage structures are usually higher than for modern construction</li>
+<li>Period-appropriate materials, craftsmanship and architectural features may need to be reinstated</li>
+<li>Standard replacement cost calculations often fall short</li>
 </ul>
-<p>A heritage reinstatement valuation is essential. Specialist underwriters (including Concordia and Lloyd\'s of London syndicates) are familiar with faith community property and can arrange appropriate cover.</p>
+<p>A reinstatement valuation from a valuer experienced with heritage buildings is the starting point. Ask your broker to place cover with an insurer that understands faith community property, and review the sum insured regularly. Our article on <a href="/blog/charity-property-underinsurance-nz/">underinsured charity buildings</a> explains why.</p>
 
 <h3>Counselling and Pastoral Care</h3>
-<p>Any pastoral counselling or advice service — formal or informal — creates professional liability risk. If a counsellee or their family later alleges harm from advice received, professional indemnity insurance covers defence costs and any awarded damages. This applies whether the counsellor is paid or volunteer.</p>
+<p>Pastoral counselling or advice, formal or informal, creates professional liability risk. If a person who received counselling, or their family, later alleges harm from advice given, professional indemnity insurance can cover defence costs and any damages awarded, subject to the policy terms. Check that the policy extends to volunteer counsellors as well as paid staff.</p>
 
-<h3>Youth Programmes and Childcare</h3>
-<p>Working with children under 18 creates obligations under the Children\'s Act 2014 — including police vetting for those in regular contact with children. Your public liability policy must specifically extend to children\'s activities. Some specialist faith insurers build safeguarding policy requirements into the coverage framework.</p>
+<h3>Youth Programmes and Children's Work</h3>
+<p>Oranga Tamariki's <a href="https://www.orangatamariki.govt.nz/working-with-children/childrens-act-requirements/about-the-act/" target="_blank" rel="noopener noreferrer">overview of the Children's Act 2014</a> describes safety checking of the government children's workforce and the adoption of child protection policies by the agencies the Act covers. Churches running programmes funded by government agencies should check whether those requirements apply to them. Every church working with children should have its own written vetting and safeguarding policy, and your public liability policy must specifically extend to children's activities. Insurers ask how leaders are vetted, supervised and trained, and the answers shape the cover offered.</p>
 
 <h3>Safeguarding and Abuse Liability</h3>
-<p>This is a sensitive but critical cover. Safeguarding or abuse liability insurance covers claims arising from allegations of inappropriate conduct — physical, emotional, or sexual — by church leaders, staff, or volunteers. It pays defence costs even where allegations are unproven, and is essential for any faith community working with vulnerable people.</p>
+<p>This is a sensitive but critical cover. Many public liability policies exclude abuse claims or cap them at a low sub-limit. Abuse liability cover, where it is available, responds to claims arising from allegations of physical, emotional or sexual abuse by leaders, staff or volunteers, and typically pays defence costs while allegations are being dealt with. Claims can surface many years after the events concerned, so the wording in place at the time matters long after the policy has been replaced.</p>
+
+<h3>Volunteers</h3>
+<p>WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/understanding-the-law/volunteers/volunteers-key-things-to-know/" target="_blank" rel="noopener noreferrer">volunteer guidance</a> explains that volunteer workers are classed as workers, while casual volunteers are classed as other persons at a workplace, alongside visitors. Organisations covered by the Health and Safety at Work Act 2015 must eliminate or minimise health and safety risks to them, and organisations not covered by the Act still have a common law duty to take reasonable care of the people involved in their activities.</p>
 
 <h3>Volunteer Transport</h3>
-<p>If church volunteers drive people to services, events, or appointments using their personal vehicles, there\'s a potential coverage gap. Personal motor policies typically don\'t extend to organised group transport. A broker can arrange a voluntary vehicle use extension to fill this gap.</p>
+<p>If volunteers drive people to services, events or appointments in their own vehicles, there can be a gap between the volunteer's own motor policy and the church's liability cover. Our article on <a href="/blog/volunteer-drivers-own-cars-insurance/">volunteer drivers and their own cars</a> explains who is covered and what to check.</p>
 
-<h2>Specialist Faith Insurance Providers in NZ</h2>
-<p>New Zealand has specialist underwriting agencies and brokers who focus specifically on faith community insurance. Concordia Underwriting Agency is one example — their products are designed for the specific activities, buildings, and liability profile of churches and faith communities. Bureau Insurance is another specialist, working primarily with a range of denominations and faith organisations.</p>
-<p>These specialists understand the breadth of what faith communities do. They ask the right questions and structure policies that actually cover the activities at hand — not just the worship services.</p>
+<h2>Working with a Specialist</h2>
+<p>Some brokers and insurers work extensively with faith communities and understand the activities, buildings and liability profile involved. Whoever you use, the test is whether they ask about everything the church does, not just the worship services, and structure cover around the answers.</p>
 
 <h2>The Annual Review Question</h2>
-<p>Every year when your policy renews, review your activities list honestly. Have you started a new community programme? Added paid staff? Taken on a new building? Begun a social enterprise? Each of these changes your risk profile — and potentially your coverage gap. A specialist broker will ask these questions proactively at renewal.</p>
-    `,
+<p>Every year at renewal, review your activities list honestly. Have you started a new community programme, added paid staff, taken on a new building, begun hiring out the hall or started a social enterprise? Each of these changes your risk profile, and potentially your coverage gap. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including churches. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Oranga Tamariki, About the Children's Act; WorkSafe, Volunteers: key things to know. Checked 1 November 2026.</em></p>
+`,
   },
   {
     slug: 'charity-property-underinsurance-nz',
@@ -1650,6 +1660,139 @@ export const blogPosts: BlogPost[] = [
 <p>If hire income has grown, or the building is used very differently from when the policy was arranged, it is worth having your public liability and property cover reviewed against how the hall is used today. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. Get a Quote and a specialist will be in touch within one business day. For more on liability at events, see our <a href="/charity-insurance/charity-public-liability/">charity public liability</a> page.</p>
 
 <p><em>Sources: Health and Safety at Work Act 2015, sections 17, 31, 33, 34 and 37; Wellington City Council, Bookable venue hire terms and conditions. Checked 15 October 2026.</em></p>
+`,
+  },
+  {
+    slug: "raffles-housie-gambling-rules-fundraising",
+    title: "Raffles, Housie and Prize Draws: The Rules for Fundraisers",
+    excerpt: "Raffles and housie are gambling under the law. How the prize and turnover classes work, which prizes are banned, how a draw must be run, and the insurance questions cash and donated prizes raise.",
+    date: "2026-11-01",
+    author: 'The CharityInsurance Crew',
+    readTime: "7 min read",
+    category: "Governance & Compliance",
+    image: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1920&q=80",
+    content: `
+<p>Raffles, housie nights, prize draws and sweepstakes are some of the most common ways community groups raise money. They are also gambling under the law, and the rules that apply depend on how much is on offer. Getting the class right, choosing permitted prizes and running a clean draw all matter for compliance, and the cash and prizes involved raise insurance questions that many groups have never put to their insurer.</p>
+
+<h2>Raffles Are Gambling</h2>
+
+<p>The Department of Internal Affairs (DIA) regulates gambling under the Gambling Act 2003. Its page on <a href="https://dia.govt.nz/Services-Casino-and-Non-Casino-Gaming-The-Rules-for-Running-a-Gambling-Activity" target="_blank" rel="noopener noreferrer">the rules for running a gambling activity</a> states that lotteries include raffles and sweepstakes, and that each activity must follow the relevant game rules. The same page says gambling can be run by societies and, in very limited circumstances, by individuals, and that the money raised must go to authorised purposes. DIA describes authorised purposes as non-commercial, and either charitable or of benefit to the community.</p>
+
+<h2>Which Class Is Your Raffle?</h2>
+
+<p>DIA's <a href="https://dia.govt.nz/Regulating-gambling-classes-of-gambling" target="_blank" rel="noopener noreferrer">classes of gambling</a> page sets out three classes that cover raffles and similar activities.</p>
+
+<ul>
+<li>Class 1: prizes or potential turnover for one session do not exceed $500. No licence is needed.</li>
+<li>Class 2: prizes for one session do not exceed $5,000 and potential turnover does not exceed $25,000. No licence is needed, but the activity must only be run by a society, the proceeds must go to authorised purposes, and details such as the society's name, the number of tickets, the closing date and the prizes must be clearly described at the point of sale.</li>
+<li>Class 3: prizes exceed $5,000. A licence is required, the activity may only be run by a society, and DIA must be satisfied that it is financially viable.</li>
+</ul>
+
+<p>DIA notes that non-cash prizes count at their retail value. A donated car, holiday or handmade quilt is valued at what it would cost to buy, not what it cost the donor, so a raffle with a generous donated prize can move into class 3 without anyone on the committee noticing. New Zealand Police's page on <a href="https://www.police.govt.nz/advice-services/personal-and-community-safety/housie-and-raffles/housie-raffles-and-games-chance" target="_blank" rel="noopener noreferrer">housie, raffles and games of chance</a> sets out the same thresholds and adds that, for housie, at least 70 percent of turnover must be paid out as prizes. DIA states that a housie licence can only be granted to a corporate society.</p>
+
+<h2>Prizes You Cannot Offer</h2>
+
+<p>DIA lists prohibited prizes, including firearms, alcohol, tobacco, taonga tūturu and vouchers for commercial sexual services. The alcohol rule is the one most likely to matter to a community fundraiser, because a bottle of wine or a hamper with beer in it is a common donated prize. DIA also states that second-hand goods and non-residential land can be offered as prizes, and that the nature of prizes must be fully disclosed.</p>
+
+<p>Food prizes have their own trap. The Ministry for Primary Industries <a href="https://www.mpi.govt.nz/food-business/exemptions-food-act-requirements/fundraising-social-community-event-food-act-requirements/" target="_blank" rel="noopener noreferrer">states</a> that selling homekill, or wild food you have caught or hunted yourself, is illegal, including using it as a prize or for fundraising.</p>
+
+<h2>Running the Draw</h2>
+
+<p>DIA's <a href="https://www.dia.govt.nz/Services-Casino-and-Non-Casino-Gaming-Lottery-Game-Rules" target="_blank" rel="noopener noreferrer">lottery game rules</a> include requirements that apply across classes 1 to 3. Where tickets are sold to the general public, the date, time and location of the draw must be publicly notified and the draw must be open to the public. Ticket sellers must collect enough details to identify and contact each buyer. Prizes may only go to the winners, must be delivered within three months of the draw (with exceptions such as a winner who cannot be found or who declines the prize), cannot carry any charge beyond the cost of entry, and cannot be changed once the lottery has started.</p>
+
+<p>Class 3 lotteries carry further rules. The draw must be supervised by a person of standing in the community who is independent of the society, and the result must be notified publicly within one week. The society must provide an independently audited Audit and Prize Statement, completed by a chartered accountant in public practice who is not connected to the lottery, within three months of the draw. Ticket butts, unsold tickets, invoices, statements and other documents must be kept for six months after the draw.</p>
+
+<h2>Where Insurance Comes In</h2>
+
+<p>None of these rules are about insurance, but a raffle or housie programme creates several exposures that a standard not-for-profit policy may or may not pick up.</p>
+
+<h3>Cash and takings</h3>
+
+<p>Ticket sales are often in cash, collected by many volunteers over several weeks and held at someone's home until banked. Where money cover is included in a policy, it usually carries separate limits for cash on premises, cash in transit and cash held in a private residence, and conditions such as the use of a locked safe. Check those limits against your largest realistic total, not your average one.</p>
+
+<h3>Theft by insiders</h3>
+
+<p>Raffle and housie money is a common setting for internal theft, because records are thin and few people check them. Fidelity or crime cover is designed to respond to dishonesty by people inside the organisation, but insurers expect basic controls in return: numbered ticket books issued and reconciled, two people counting takings, and prompt banking. Our article on <a href="/blog/charity-fraud-fidelity-cover-nz/">fraud in the charitable sector</a> covers this in more detail.</p>
+
+<h3>Prizes in your care</h3>
+
+<p>A donated vehicle, boat, artwork or holiday is the society's responsibility until it reaches the winner, and DIA's rules can require a class 3 prize to be held for at least three months if the winner cannot be found. Ask whether your contents or property policy covers prizes held for a draw, including when they are displayed off-site, and whether a vehicle prize needs its own motor cover while it is parked at events or driven to the handover.</p>
+
+<h3>Draw nights and housie sessions</h3>
+
+<p>A public draw at a fundraising dinner, or a weekly housie session, is an event with members of the public on your premises. Public liability is the cover that responds to third-party injury or property damage claims, so the activity should fall within what you have described to your insurer. Our <a href="/charity-insurance/charity-event-insurance/">charity event insurance</a> page sets out what to check.</p>
+
+<h3>Committee decisions</h3>
+
+<p>A raffle run in the wrong class, with a prohibited prize, or with proceeds used for something other than authorised purposes, is a governance problem as well as a compliance one. Trustee or management liability cover may respond to some claims arising from committee decisions, but policies commonly exclude fines and deliberate breaches, so good process remains the main protection.</p>
+
+<h2>A Short Checklist</h2>
+
+<p>Before tickets go on sale, total the retail value of every prize to confirm the class, and check the turnover limit if you plan to sell a large number of tickets. Remove any prohibited prizes. Decide who will supervise the draw and publish the date, time and place. Issue numbered ticket books, record who holds each one, and reconcile every book against the cash banked. Keep your records for at least six months after the draw. Then check that your insurance covers the cash, the prizes, the event and the people handling the money.</p>
+
+<h2>Get Your Cover Checked</h2>
+
+<p>If raffles or housie have become a regular part of your fundraising, it is worth having your money, fidelity and liability cover reviewed against what you actually do. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Department of Internal Affairs, Classes of Gambling, The Rules for Running a Gambling Activity, and Lottery Game Rules; New Zealand Police, Housie, raffles and games of chance; Ministry for Primary Industries, Fundraising, social and community event Food Act requirements. Checked 1 November 2026.</em></p>
+`,
+  },
+  {
+    slug: "fundraising-food-stalls-food-act-rules",
+    title: "Sausage Sizzles and Bake Sales: Food Rules for Fundraisers",
+    excerpt: "When a food fundraiser needs to register under the Food Act 2014, what safe and suitable means, the homekill and donated food rules, and how to check your liability cover for food stalls.",
+    date: "2026-11-01",
+    author: 'The CharityInsurance Crew',
+    readTime: "7 min read",
+    category: "Risk Management",
+    image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1920&q=80",
+    content: `
+<p>A sausage sizzle outside the hardware store, a cake stall at the school gala or a soup lunch after a working bee is about as familiar as community fundraising gets. Most of these do not need to be registered under the Food Act 2014, but the exemption has limits, it does not remove the duty to sell safe food, and a food poisoning complaint lands on the organisation that ran the stall. Here is what the rules say and where insurance fits.</p>
+
+<h2>When You Do Not Need to Register</h2>
+
+<p>The Ministry for Primary Industries (MPI) <a href="https://www.mpi.govt.nz/food-business/exemptions-food-act-requirements/exemptions-plans-programmes/" target="_blank" rel="noopener noreferrer">exemptions guidance</a> states that you do not need a food control plan or national programme if you sell food for fundraising less than 20 times a year, and gives sausage sizzles, raffles and charity events as examples. It points to Schedule 3 of the Food Act 2014 for the full list of exemptions, and to section 33 for individual exemptions, which must be applied for.</p>
+
+<p>MPI's guidance on <a href="https://www.mpi.govt.nz/food-business/exemptions-food-act-requirements/fundraising-social-community-event-food-act-requirements/" target="_blank" rel="noopener noreferrer">fundraising, social and community event requirements</a> adds two further situations that do not need registration. Selling food once a calendar year at an event such as a local fair only requires you to make safe and suitable food. And sports or social club members providing food do not need to register when food is not the purpose of the event. MPI's example is a bowling club selling nibbles to members at a games night.</p>
+
+<h2>When You Do Need to Register</h2>
+
+<p>The same MPI page lists situations that need registration, including fundraising with food more than 20 times a year, catering or selling food at clubs, bars or restaurants, and bartering or exchanging food commercially. It says catered meals for clubs, or selling food at a club bar, will likely require registration. MPI also lists selling food more than once a year at fairs, markets or community events, so a group with a regular market stall should check which rule applies to it.</p>
+
+<p>The 20-times limit is easy to pass without noticing. A group that runs a sausage sizzle most Saturdays through summer, or a weekly cake stall at a market, can reach it within a few months. Keep a simple log of every food fundraiser through the year so the committee knows where it stands.</p>
+
+<p>For marae, MPI states that bringing kai to share does not require registration, but selling kai there does. Its <a href="https://www.mpi.govt.nz/food-business/exemptions-food-act-requirements/exemptions-plans-programmes/" target="_blank" rel="noopener noreferrer">exemptions guidance</a> separately treats food served where food is not the purpose of the gathering, such as at a tangi, as exempt.</p>
+
+<h2>Safe and Suitable Still Applies</h2>
+
+<p>Being exempt from registration is not an exemption from food safety. MPI states that exempt food must still be safe, meaning it won't make people sick, and suitable, meaning it meets rules around labelling and what it contains and is what people expect it to be. MPI publishes a short guide, "Hot tips for a safe and successful sausage sizzle", alongside its fundraising guidance. It also notes that councils may have their own requirements, including where you can sell food, and recommends contacting your local council before the event.</p>
+
+<p>Simple habits help with both safety and any later complaint: keep raw and cooked food apart, cook sausages and meat right through, keep chilled food cold until it goes on the grill, have handwashing available, tell buyers what is in home baking, and keep receipts showing where ingredients came from. A written note of who ran the stall and what was sold is useful if anyone reports feeling unwell afterwards.</p>
+
+<h2>Homekill, Wild Food and Donated Food</h2>
+
+<p>MPI states that selling homekill, or wild food you have caught or hunted yourself, is illegal, including using it as a prize, for fundraising, for bartering or for contract supply. That rules out venison from a member's hunting trip on the barbecue, or a homekill lamb as a raffle prize.</p>
+
+<p>Donated food has its own rule. MPI explains that the Food Act's "Good Samaritan" clause protects donors from liability if the food was safe and suitable when donated and came with the information the receiver needs. It only covers food the donor normally sells, not homemade items such as cakes, and donated food must keep its original labelling. Food banks and community pantries that receive donations from businesses should keep that labelling with the product when it is passed on.</p>
+
+<h2>Where Insurance Comes In</h2>
+
+<p>If someone becomes ill after eating at your stall, the complaint or claim will usually be directed at the organisation that ran it. Public liability policies commonly include products liability, the part that responds to injury or illness caused by something you sold or supplied, but some policies limit or exclude it, and most only respond to activities that have been declared. Check four things with your insurer or broker:</p>
+
+<ul>
+<li>that food sales and fundraising stalls are within the activities described on your policy, including off-site stalls outside shops and at markets;</li>
+<li>that products liability is included, and what limit applies to it;</li>
+<li>whether volunteers handling food are treated as insured persons under the liability policy;</li>
+<li>whether the shop or venue hosting your stall requires a certificate of currency, and for what limit.</li>
+</ul>
+
+<p>Gas barbecues and hot plates also bring a burns and fire risk for volunteers and the public. WorkSafe's <a href="https://www.worksafe.govt.nz/managing-health-and-safety/getting-started/understanding-the-law/volunteers/volunteers-key-things-to-know/" target="_blank" rel="noopener noreferrer">guidance for volunteers</a> explains that organisations covered by the Health and Safety at Work Act 2015 must eliminate or minimise health and safety risks and have an emergency plan, and that organisations not covered by the Act still have a common law duty to take reasonable care of the people involved in their activities. ACC covers accidental injuries, but its <a href="https://www.acc.co.nz/im-injured/financial-support/weekly-compensation/how-payments-work" target="_blank" rel="noopener noreferrer">weekly compensation</a> is paid at up to 80% of earnings, which leaves little or nothing for volunteers who are retired or not in paid work. Volunteer personal accident cover can fill part of that gap.</p>
+
+<h2>Get Your Cover Checked</h2>
+
+<p>If food fundraising has become a regular part of what your group does, check that your liability cover reflects it. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. Get a Quote and a specialist will be in touch within one business day. For more on running events, see our guide to <a href="/blog/public-liability-charity-events-nz/">public liability for charity events</a>.</p>
+
+<p><em>Sources: Ministry for Primary Industries, Who doesn't need a food control plan or national programme? and Fundraising, social and community event Food Act requirements; WorkSafe, Volunteers: key things to know; ACC, How weekly compensation payments work. Checked 1 November 2026.</em></p>
 `,
   },
 ];

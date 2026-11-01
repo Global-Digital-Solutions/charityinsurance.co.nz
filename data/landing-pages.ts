@@ -569,4 +569,28 @@ export const landingPages: LandingPage[] = [
     coverageAngle: "The exposure that most often catches animal welfare charities is the foster home. A rescue dog that bites a visitor or a neighbour while in foster care can lead to a claim against the foster carer, the charity or both, and a foster carer's own home and contents policy may not respond to an animal they do not own. Check whether the charity's public liability policy extends to animals in its care wherever they are housed, and set out in the foster agreement who is responsible for what. The legal backdrop matters too. MPI's animal welfare overview describes the Animal Welfare Act 1999 as placing \"a duty of care on people in charge of animals to meet their animal's needs\", so the charity's care standards, and the board's oversight of them, are part of its governance risk. Health and safety law also applies once the charity employs anyone: under the Health and Safety at Work Act 2015, volunteers who work regularly as an integral part of its operations are volunteer workers, and animal handling, transport and cleaning chemicals are typical risks to manage. Volunteer accident cover matters because ACC weekly compensation is only paid to people who were employees or self-employed when injured, which excludes many of the retired volunteers rescues rely on.",
     cta: "Get a Quote",
   },
+  {
+    slug: "arts-culture-insurance",
+    metaTitle: "Arts and Culture Organisation Insurance | Get a Quote",
+    metaDesc: "Insurance for theatre companies, galleries, festivals and arts trusts. Collections, public liability, trustee, event and volunteer cover. Get a Quote.",
+    h1: "Insurance for Arts and Culture Organisations",
+    intro: "Theatre companies, galleries, orchestras, kapa haka groups, festivals and community arts trusts share a set of risks that ordinary business insurance handles poorly. They look after artworks, instruments, costumes and sets that are hard or impossible to replace, put audiences and volunteers in the same room as stage machinery and lighting rigs, tour equipment between venues, and commit money to productions months before the first ticket is sold. Many started small and grew into trusts with staff, premises and funding agreements while their insurance stayed much as it was.",
+    heroImage: "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1920&q=80",
+    keyPoints: [
+      "Collections and fine art cover on an agreed-value basis, including works on loan to or from the organisation",
+      "Public liability for performances, exhibitions, workshops, festivals and audiences at hired venues",
+      "Equipment, instruments, costumes and sets covered on premises, in storage and in transit between venues",
+      "Event cancellation for productions and festivals with significant upfront costs",
+      "Trustee and management liability for board decisions on programming, leases, funding agreements and employment",
+      "Volunteer personal accident cover for front-of-house, backstage and festival volunteers",
+    ],
+    whyUs: "charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including arts trusts, performing companies, galleries and festivals. A specialist will look at what you own, what you borrow, where you perform or exhibit and what your funders and venues require, and where the gaps are between your policies. Get a Quote and a specialist will be in touch within one business day.",
+    relatedOrgs: [
+      "arts-culture",
+      "cultural-heritage-organisations",
+      "registered-charities",
+    ],
+    coverageAngle: "The exposure arts organisations most often misjudge is value. A building and contents policy written on a replacement-cost basis does not suit an artwork, a historic instrument or a set of handmade costumes, so collections are usually insured on an agreed-value basis with values reviewed regularly, and loan agreements often set out who must insure a work while it is away from its owner. Check that cover follows equipment and works in transit and at other venues, not just at your own premises. People are the other main exposure. WorkSafe's guidance on volunteers explains that volunteer workers are classed as workers, while casual volunteers are classed as other persons at a workplace, alongside visitors and customers, and organisations covered by the Health and Safety at Work Act 2015 must eliminate or minimise the risks to both, which for a performing company means rigging, lighting, stage machinery and get-ins. Volunteer accident cover matters because ACC weekly compensation is paid at up to 80% of earnings, which leaves little for retired or student volunteers who were not earning when injured. Rides or amusement devices at a festival bring their own requirements: WorkSafe advises organisers to use only operators who can demonstrate that the device is registered.",
+    cta: "Get a Quote",
+  },
 ];
