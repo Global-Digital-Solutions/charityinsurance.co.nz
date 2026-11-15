@@ -593,4 +593,28 @@ export const landingPages: LandingPage[] = [
     coverageAngle: "The exposure arts organisations most often misjudge is value. A building and contents policy written on a replacement-cost basis does not suit an artwork, a historic instrument or a set of handmade costumes, so collections are usually insured on an agreed-value basis with values reviewed regularly, and loan agreements often set out who must insure a work while it is away from its owner. Check that cover follows equipment and works in transit and at other venues, not just at your own premises. People are the other main exposure. WorkSafe's guidance on volunteers explains that volunteer workers are classed as workers, while casual volunteers are classed as other persons at a workplace, alongside visitors and customers, and organisations covered by the Health and Safety at Work Act 2015 must eliminate or minimise the risks to both, which for a performing company means rigging, lighting, stage machinery and get-ins. Volunteer accident cover matters because ACC weekly compensation is paid at up to 80% of earnings, which leaves little for retired or student volunteers who were not earning when injured. Rides or amusement devices at a festival bring their own requirements: WorkSafe advises organisers to use only operators who can demonstrate that the device is registered.",
     cta: "Get a Quote",
   },
+  {
+    slug: "social-service-insurance",
+    metaTitle: "Social Service Provider Insurance | Get a Quote",
+    metaDesc: "Insurance for social service providers, foodbanks, counselling and family support charities. Liability, trustee, cyber and volunteer cover. Get a Quote.",
+    h1: "Insurance for Social Service Providers",
+    intro: "Family support services, foodbanks, budgeting services, counselling agencies, youth workers and community housing providers work closely with people at difficult points in their lives. That work brings risks that a general business policy rarely handles well: advice and support that can be questioned later, home visits and outreach, staff and volunteers working alone, sensitive personal information, and government contracts that set out insurance and safety requirements of their own. Many providers have grown from a small volunteer group into an organisation with paid staff, several programmes and funding agreements, while their insurance stayed much as it was.",
+    heroImage: "https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=1920&q=80",
+    keyPoints: [
+      "Professional indemnity for counselling, social work, budgeting, advocacy and other support services, whether or not a fee is charged",
+      "Public liability for premises, programmes, foodbank distribution, outreach and community events",
+      "Trustee and management liability for board decisions on contracts, employment, funding and health and safety",
+      "Cyber and privacy cover for client records, case notes and the systems that hold them",
+      "Employment practices liability for paid staff and the disputes that can follow restructures or contract changes",
+      "Volunteer personal accident cover for drivers, foodbank packers, mentors and event helpers",
+    ],
+    whyUs: "charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including social service providers, foodbanks and community support agencies. A specialist will look at the services you deliver, where and how you deliver them, what your funders and contracts require, and where the gaps are between your policies. Get a Quote and a specialist will be in touch within one business day.",
+    relatedOrgs: [
+      "social-services",
+      "registered-charities",
+      "community-groups-trusts",
+    ],
+    coverageAngle: "The exposure social service providers most often underestimate is the service itself. Counselling, social work, budgeting and advocacy can all lead to a claim that advice or support was wrong or negligent, and a public liability policy is not designed for that, so professional indemnity matters even when services are free. Check that the policy describes your services accurately and covers both staff and volunteers who deliver them. People rules add to the picture. The Social Workers Registration Board states that since mandatory registration took effect on 27 February 2021, anyone who calls themselves, is known as or is held out to be a social worker must be registered. Oranga Tamariki explains that organisations receiving government funding to provide regulated services to children must safety check the people they pay to work with children, including a police vet, identity check, interview, referee checks and a risk assessment, and update those checks every 3 years. Health and safety duties cover home visits and lone working: WorkSafe's guidance on volunteers explains that volunteer workers are classed as workers and casual volunteers as other persons at a workplace, and organisations covered by the Health and Safety at Work Act 2015 must eliminate or minimise risks to both. Client records are the other main exposure. The Office of the Privacy Commissioner says a breach that has caused or might cause serious harm must be notified as soon as practicable, ideally within 72 hours. Volunteer accident cover matters because ACC weekly compensation is paid at up to 80% of earnings, which leaves little for volunteers who were not earning when injured.",
+    cta: "Get a Quote",
+  },
 ];

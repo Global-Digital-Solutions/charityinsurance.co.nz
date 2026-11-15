@@ -409,54 +409,57 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'charity-property-underinsurance-nz',
-    title: 'The Hidden Cost: Why Most Charity Buildings Are Underinsured',
-    excerpt: 'Construction costs have risen significantly in recent years. If your charity building\'s sum insured hasn\'t kept pace, you could face a massive shortfall in the event of a total loss. Here\'s how to check — and fix it.',
-    date: '2026-01-22',
+    title: "The Hidden Cost: Why Charity Buildings Are Often Underinsured",
+    excerpt: "If your building's sum insured has not kept pace with rebuild costs, a total loss could leave a large shortfall. How to check your cover, what natural hazards cover does and does not include, and how to fix a gap.",
+    date: "2026-11-15",
     author: 'The CharityInsurance Crew',
-    readTime: '6 min read',
+    readTime: "6 min read",
     category: 'Property Cover',
     image: 'https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=1920&q=80',
     content: `
-<p>If you asked 100 New Zealand community organisations whether their building was adequately insured, the vast majority would say yes. If you then asked when they last had a professional replacement cost valuation, most would struggle to answer. This disconnect — between assumed adequacy and actual coverage — is one of the most common and costly issues in the charity sector.</p>
+<p>Ask a community organisation whether its building is adequately insured and the answer is usually yes. Ask when it last had a professional rebuild cost valuation and the answer is often much less certain. That gap between assumed and actual cover is one of the most common and costly problems for charities that own property, and it usually only comes to light after a fire, flood or earthquake.</p>
 
 <h2>Why Underinsurance Is So Common</h2>
-<p>The most common causes of underinsurance for community buildings:</p>
 
-<h3>Original Policy Set-Up and Not Revisited</h3>
-<p>Many charities set their building sum insured when they first purchased the property or first obtained insurance — then renewed without updating the figure. A building insured for $800,000 in 2018 may cost $1.4 million to rebuild in 2026.</p>
+<h3>The Sum Insured Was Set Years Ago</h3>
+<p>Many organisations set a building sum insured when they first bought or insured the property, then renewed year after year without revisiting it. Building and labour costs change over time, so a figure that was right a decade ago may now fall well short of what a rebuild would cost.</p>
 
-<h3>Construction Cost Inflation</h3>
-<p>New Zealand\'s construction industry experienced significant cost inflation over the 2020–2025 period. Material costs, labour costs, and subcontractor rates all increased substantially. Buildings insured at pre-inflation values are now systematically underinsured across the sector.</p>
+<h3>Market Value Is Not Rebuild Cost</h3>
+<p>Community halls, churches, marae and other special-purpose buildings can have a modest market value but a high rebuild cost, because of their size, construction, materials or heritage features. A sum insured based on market value, a rating valuation or the original purchase price can leave a large gap.</p>
 
-<h3>Heritage and Special-Purpose Buildings</h3>
-<p>Community halls, churches, marae, and other special-purpose buildings are particularly prone to underinsurance. Their rebuild costs are higher than standard commercial construction — but their sums insured are often based on market value (which may be lower than rebuild cost) or outdated valuations.</p>
+<h3>Improvements Were Never Added</h3>
+<p>Extensions, new kitchens, heating, roofing, solar panels and accessibility work all add to the cost of a rebuild. If the insurer is not told and the sum insured is not updated, the improvements may be only partly covered.</p>
 
-<h3>Improvements Not Updated</h3>
-<p>Renovations, extensions, upgraded heating, new roofing — any improvement to a building should be reflected in an updated sum insured. Many organisations complete improvements without telling their insurer.</p>
+<h3>Rebuild Costs Go Beyond Construction</h3>
+<p>A total loss usually involves more than putting up a new building. Demolition and site clearance, professional fees, consents and the cost of building to the standards that apply at the time can all add to the bill. Ask whether your sum insured allows for each of them.</p>
 
-<h2>What Happens in a Total Loss with Underinsurance</h2>
-<p>If your building is insured for $1 million but would cost $1.5 million to rebuild, the insurance payout is $1 million — leaving a $500,000 shortfall. For a charitable trust that owns its community hall outright, this $500,000 gap may be the difference between rebuilding and closing.</p>
-<p>In some policies, a co-insurance or averaging clause applies — which means that if you\'re significantly underinsured, the insurer reduces all claims proportionally, not just total loss claims. This means even a partial loss payout is reduced.</p>
+<h2>What Underinsurance Means in a Claim</h2>
+<p>As a simple example, if a hall is insured for $1 million but would cost $1.5 million to rebuild, a total loss leaves the organisation $500,000 short. For a trust that owns its hall outright, that gap can be the difference between rebuilding and closing.</p>
+<p>Some policies also include an averaging or co-insurance condition. Where it applies and the building is significantly underinsured, the insurer can reduce a partial loss claim in proportion to the shortfall, not just a total loss. Check your policy wording for any such condition.</p>
 
-<h2>How to Check Whether You\'re Underinsured</h2>
+<h2>Natural Hazards and Community Buildings</h2>
+<p>Charities sometimes assume the Natural Hazards Commission Toka Tū Ake will pick up part of an earthquake or flood loss. NHC's <a href="https://www.naturalhazards.govt.nz/insurance-and-claims/about-nhcover/" target="_blank" rel="noopener noreferrer">About NHCover page</a> explains that its cover applies to dwellings insured under a home insurance policy that includes fire cover, with a building cover cap of generally $300,000 plus GST per dwelling. Halls, churches, offices and other non-residential buildings are not dwellings, so their natural hazard cover depends entirely on the organisation's own policy and sum insured. Our guide to <a href="/blog/natural-hazards-cover-charity-buildings/">natural hazards cover for charity buildings</a> explains which buildings qualify.</p>
+<p>Older masonry buildings bring a further question. The earthquake-prone building system is changing, and MBIE's <a href="https://www.mbie.govt.nz/about/news/have-your-say-on-draft-earthquake-prone-building-guidance" target="_blank" rel="noopener noreferrer">October 2026 update</a> says the new system applies from 1 July 2027. A change in a building's status does not change its rebuild cost, so the sum insured still needs checking. See our article on <a href="/blog/earthquake-prone-building-changes-halls-churches/">the earthquake-prone building changes</a>.</p>
 
-<h3>Step 1 — Find Your Current Sum Insured</h3>
-<p>Pull out your current policy schedule and find the building sum insured. This is the maximum amount your insurer will pay in the event of a total loss.</p>
+<h2>How to Check Whether You Are Underinsured</h2>
 
-<h3>Step 2 — Get a Replacement Cost Estimate</h3>
-<p>A formal building replacement cost valuation from a registered valuer or quantity surveyor will give you an accurate rebuild estimate. Insurers typically recommend this every 3–5 years, or after significant construction cost movements.</p>
-<p>Some insurers provide building cost calculators — but these should be used as a cross-check, not a substitute for a professional estimate for a complex or heritage building.</p>
+<h3>Step 1: Find Your Current Sum Insured</h3>
+<p>Your policy schedule shows the building sum insured, which is generally the most the insurer will pay for that building. Note whether it is described as a replacement, reinstatement or indemnity value, as these respond differently.</p>
 
-<h3>Step 3 — Compare and Update</h3>
-<p>If there\'s a gap between your current sum insured and the replacement cost estimate, contact your broker immediately to update your policy. The additional premium cost is almost always a fraction of the potential shortfall.</p>
+<h3>Step 2: Get a Rebuild Cost Estimate</h3>
+<p>A rebuild cost valuation from a registered valuer or quantity surveyor gives you an independent figure to compare against. For a complex or heritage building, a professional estimate is far more reliable than an online calculator, which is best used as a cross-check. Keep the report on file and set a date for the next one.</p>
 
-<h2>Indexed Sum Insured: An Automatic Adjustment</h2>
-<p>Some policies include an index-linked or CPI-adjusted sum insured that increases automatically at renewal based on construction cost inflation indices. This doesn\'t replace periodic professional valuations but does reduce the risk of the sum insured falling materially behind real-world costs between valuations.</p>
-<p>Ask your broker whether an indexed sum insured is available for your property cover.</p>
+<h3>Step 3: Compare and Update</h3>
+<p>If the estimate is higher than your sum insured, talk to your insurer or broker about increasing it before the next renewal. Record the decision in the board minutes, since property is often a charity's largest asset and keeping it protected is part of the board's governance role.</p>
 
-<h2>The Bottom Line</h2>
-<p>Getting a current replacement cost estimate is a low-cost action with potentially high consequences if not done. For charities that steward community assets on behalf of their communities, ensuring those assets are properly protected is a fundamental governance responsibility — not a nice-to-have.</p>
-    `,
+<h2>Indexed Sums Insured</h2>
+<p>Some policies offer a sum insured that is adjusted automatically at renewal in line with a building cost index. It can reduce the risk of falling behind between valuations, but it does not replace a periodic professional valuation, particularly after alterations or for unusual buildings. Ask your insurer or broker whether it is available on your policy.</p>
+
+<h2>Get Your Property Cover Reviewed</h2>
+<p>A current rebuild cost estimate is a low-cost step with potentially large consequences if it is skipped. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Natural Hazards Commission Toka Tū Ake, About NHCover; Ministry of Business, Innovation and Employment, Have your say on draft earthquake-prone building guidance. Checked 15 November 2026.</em></p>
+`,
   },
   {
     slug: 'nfp-insurance-nz-complete-guide',
@@ -520,50 +523,41 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'aged-care-charity-insurance-nz',
-    title: 'Insurance for Aged Care Charities and Rest Homes in New Zealand',
-    excerpt: 'Trust-owned aged care facilities face some of the most complex insurance requirements in the charity sector. Here is what every aged care board and trustee needs to know.',
-    date: '2026-05-02',
+    title: "Insurance for Aged Care Charities and Rest Homes",
+    excerpt: "Not-for-profit aged care providers combine care, governance, property, privacy and regulatory risk. What boards should check, including how natural hazards cover now applies to rest homes.",
+    date: "2026-11-15",
     author: 'The CharityInsurance Crew',
-    readTime: '8 min read',
+    readTime: "7 min read",
     category: 'Organisation Types',
     image: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1920&q=80',
     content: `
-<p>New Zealand has over 650 aged care facilities, and a significant proportion of them are operated by charitable trusts and not-for-profit governance structures. These organisations provide essential services to some of New Zealand's most vulnerable people — but the complexity of their insurance requirements is often underappreciated by the boards and trustees who govern them.</p>
+<p>Some rest homes, retirement villages and dementia care units are run by charitable trusts, religious and welfare organisations and other not-for-profit bodies. They care for some of the most vulnerable people in the community, and they combine more types of risk than almost any other charity: care quality, governance, specialist buildings, a large workforce and sensitive health information. Boards often find their insurance has not kept pace with the organisation.</p>
 
-<h2>The Unique Risk Profile of Aged Care Charities</h2>
-<p>Not-for-profit aged care organisations face a layered risk profile that sets them apart from most other charities. They combine professional care liability (the risk of claims arising from the quality of care delivered), governance liability (the personal exposure of trustees for management decisions), significant property risk (complex facilities with specialist infrastructure), employment risk (large care workforces with high turnover), data risk (extensive sensitive health records), and statutory risk (a highly regulated operating environment with multiple pieces of legislation). Getting all of these right requires a broker with specific aged care sector experience.</p>
+<h2>A Layered Risk Profile</h2>
+<p>A not-for-profit aged care provider typically needs to think about professional or care liability (claims about the quality of care), trustee and management liability (claims about the board's decisions), property (complex buildings with specialist services), employment (a large care workforce), cyber and privacy (resident health records) and statutory liability (a heavily regulated environment). Each is usually a separate cover or section, and the gaps tend to sit between them.</p>
 
-<h2>Professional Care Liability: The Cornerstone Cover</h2>
-<p>Professional indemnity — or care malpractice — insurance is the most significant cover for aged care organisations. If a resident or their family alleges that care services were inadequate, inappropriate, or negligently delivered, a professional indemnity claim results. These claims can arise from allegations of:</p>
-<ul>
-<li>Medication errors or administration failures</li>
-<li>Falls and physical injury resulting from inadequate supervision</li>
-<li>Neglect or failure to provide adequate care</li>
-<li>Pressure injury or hospital-acquired infection</li>
-<li>Failure to follow care plans or resident preferences</li>
-<li>Inadequate response to a resident's deteriorating condition</li>
-</ul>
-<p>The Health and Disability Commissioner's office receives a significant number of complaints relating to aged care services each year. Matters can escalate to the Human Rights Review Tribunal or civil courts, with defence costs and damages that make adequate professional indemnity limits essential.</p>
+<h2>Care and Professional Liability</h2>
+<p>Allegations that care was inadequate, inappropriate or negligent are the central liability exposure for aged care. They can arise from medication errors, falls, pressure injuries, missed changes in a resident's condition or failure to follow a care plan. Professional or care liability cover is designed to respond to claims of this kind, including defence costs, but policies vary in how they define the services covered, so check that the wording matches what you actually provide.</p>
+<p>Complaints may also go to the Health and Disability Commissioner (HDC). HDC's <a href="https://hdc.org.nz/making-a-complaint/complaint-process" target="_blank" rel="noopener noreferrer">complaint process page</a> explains that outcomes include an apology, recommended changes that HDC follows up, referral to another agency, and, after a formal investigation, a finding that a person's rights were breached. HDC states that a formal investigation is a serious step that often takes about two years, and that very rarely a provider found in breach is referred to the Director of Proceedings. Responding to an investigation takes time and often legal help, so ask whether your policy covers the costs of responding to HDC and other regulators.</p>
 
-<h2>Trustee Liability: Protecting Your Board</h2>
-<p>The individuals who serve on the boards and trusts of aged care charities carry significant personal governance liability. Decisions around resident welfare, financial management, staff employment, capital investment, and regulatory compliance all create exposure for trustees. Under the Health and Safety at Work Act 2015, governance failures that contribute to serious harm can result in personal prosecution alongside the organisation itself.</p>
-<p>The Incorporated Societies Act 2022 — which applies to many aged care charitable trusts — has strengthened officer duties and made governance expectations more explicit. Trustees of aged care organisations who have not reviewed their D&O coverage since 2022 should do so as a priority.</p>
+<h2>Trustee Liability: Protecting the Board</h2>
+<p>Board members of aged care charities make decisions about resident welfare, staffing, capital works, finances and compliance, and they can be personally exposed. Under section 44 of the <a href="https://legislation.govt.nz/act/public/2015/70/en/2025-04-05B.pdf" target="_blank" rel="noopener noreferrer">Health and Safety at Work Act 2015</a>, an officer of a PCBU must exercise due diligence to ensure the organisation complies with its duties, including keeping up to date on health and safety matters, understanding the hazards of the operation and checking that it has adequate resources and processes. Trustee or management liability cover can pay defence costs for claims and investigations arising from board decisions. Section 29 of the same Act makes insurance against fines under the Act unlawful, so no policy can pay a fine imposed on the organisation or an officer.</p>
 
 <h2>Property: Getting the Sum Insured Right</h2>
-<p>Aged care facilities are among the most complex properties to insure correctly. A modern rest home or dementia care unit includes specialist infrastructure that is expensive to replace: clinical hand basins, medical gas systems, fire suppression and sprinkler systems, lifting hoists, nurse call systems, environmental monitoring, and specialist fitout throughout. The cost of rebuilding an aged care facility per square metre is significantly higher than a standard commercial building.</p>
-<p>Organisations that insure their buildings at standard commercial replacement rates — or that haven't had a professional valuation in five or more years — are likely underinsured. A specialist quantity surveyor who understands healthcare facility reinstatement should be engaged to provide a current replacement cost estimate before your next renewal.</p>
+<p>Aged care buildings are expensive to rebuild. Nurse call systems, sprinklers, hoists, specialist bathrooms and clinical fit-out all add to the cost, and a valuation done on general commercial rates or several years ago is likely to be too low. A quantity surveyor or valuer with healthcare experience can provide a rebuild cost estimate before your next renewal. Our guide to <a href="/blog/charity-property-underinsurance-nz/">underinsured charity buildings</a> sets out the steps.</p>
+<p>Natural hazard cover deserves a specific check. Section 6(2) of the <a href="https://legislation.govt.nz/act/public/2023/1/en/latest/" target="_blank" rel="noopener noreferrer">Natural Hazards Insurance Act 2023</a> treats buildings used for long-term accommodation for the elderly as dwellings, and the Natural Hazards Commission's <a href="https://www.naturalhazards.govt.nz/insurance-and-claims/about-nhcover/" target="_blank" rel="noopener noreferrer">About NHCover page</a> confirms that a rest home is treated as a dwelling for damage first occurring on or after 1 July 2024. The Act excludes buildings used primarily for non-accommodation purposes, such as a hospital, so a facility offering both rest home and hospital-level care should confirm with its insurer how each part is classified. Our article on <a href="/blog/natural-hazards-cover-charity-buildings/">natural hazards cover for charity buildings</a> explains the caps and limits.</p>
 
-<h2>Cyber Insurance: Essential for Health Data Holders</h2>
-<p>Aged care facilities hold extensive and highly sensitive resident data: health histories, medication records, financial information, cognitive assessments, and family contact details. The Privacy Act 2020 classifies health information as sensitive personal information and requires mandatory notification to the Privacy Commissioner and affected individuals in the event of a serious breach.</p>
-<p>The costs of responding to a data breach — forensic investigation, legal advice, individual notification (which can be substantial for a facility with hundreds of current and former residents), and regulatory engagement — can easily exceed $100,000. Cyber insurance is not a nice-to-have for aged care organisations; it is a core risk management tool.</p>
+<h2>Cyber and Privacy</h2>
+<p>Aged care providers hold health histories, medication records, financial details and family contacts for current and former residents. Under the Privacy Act 2020, a privacy breach that has caused or is likely to cause serious harm must be notified. The Office of the Privacy Commissioner's <a href="https://privacy.org.nz/responsibilities/privacy-breaches/notify-us" target="_blank" rel="noopener noreferrer">NotifyUs guidance</a> says notification must be made as soon as practicable, ideally within 72 hours of becoming aware of a notifiable breach, and that affected people should be told as soon as possible unless an exception applies. Cyber insurance can help with the costs of investigating and responding to a breach, including notifying residents and families. Our guide on <a href="/blog/nz-charity-privacy-breach-what-to-do/">what to do after a privacy breach</a> has more detail.</p>
 
-<h2>Regulatory and Statutory Liability</h2>
-<p>Aged care organisations operate under multiple pieces of legislation that create statutory liability exposure: the Health and Safety at Work Act 2015, the Privacy Act 2020, the Health and Disability Commissioner Act 1994, the Residential Care and Disability Support Services Standards, and the Vulnerable Children Act 2014 (for staff working with residents with cognitive impairment who may be considered vulnerable). Statutory liability insurance covers defence costs in regulatory proceedings, even where the ultimate outcome is favourable, and some fines and penalties where the law allows them to be insured. Fines under the Health and Safety at Work Act 2015 cannot lawfully be insured.</p>
+<h2>Standards and Statutory Liability</h2>
+<p>The Ministry of Health publishes guidance on implementing the Ngā Paerewa Health and Disability Services Standard (NZS 8134:2021) through its <a href="https://www.health.govt.nz/regulation-legislation/certification-of-health-care-services/standards/nga-paerewa-health-and-disability-services-standard/training-and-support" target="_blank" rel="noopener noreferrer">Ngā Paerewa training and support page</a>. Regulatory investigations under health and safety, privacy or health legislation can be costly even when the outcome is favourable. Statutory liability cover can respond to defence costs and some penalties where the law allows them to be insured, but not to fines under the Health and Safety at Work Act 2015.</p>
 
-<h2>Getting the Right Broker</h2>
-<p>Specialist aged care insurance requires a broker who understands both the healthcare sector and the not-for-profit governance structure. The combination of professional liability, governance liability, complex property, and health data risk requires bespoke structuring — not an off-the-shelf charity package.</p>
-<p>CharityInsurance.co.nz can match your aged care organisation with a broker who has genuine experience in this space. Our matching service is free, and we only recommend brokers we know personally. <a href="/contact/">Get in touch today</a>.</p>
-    `,
+<h2>Get Your Cover Reviewed</h2>
+<p>Aged care insurance usually needs to be structured around the specific services, buildings and governance of the organisation rather than bought as a standard charity package. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including aged care providers. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Health and Disability Commissioner, About the complaint process; Health and Safety at Work Act 2015, sections 29 and 44; Natural Hazards Insurance Act 2023, section 6; Natural Hazards Commission Toka Tū Ake, About NHCover; Office of the Privacy Commissioner, Notify us; Ministry of Health, Ngā Paerewa training and support. Checked 15 November 2026.</em></p>
+`,
   },
   {
     slug: 'marae-insurance-nz',
@@ -1793,6 +1787,128 @@ export const blogPosts: BlogPost[] = [
 <p>If food fundraising has become a regular part of what your group does, check that your liability cover reflects it. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. Get a Quote and a specialist will be in touch within one business day. For more on running events, see our guide to <a href="/blog/public-liability-charity-events-nz/">public liability for charity events</a>.</p>
 
 <p><em>Sources: Ministry for Primary Industries, Who doesn't need a food control plan or national programme? and Fundraising, social and community event Food Act requirements; WorkSafe, Volunteers: key things to know; ACC, How weekly compensation payments work. Checked 1 November 2026.</em></p>
+`,
+  },
+  {
+    slug: "natural-hazards-cover-charity-buildings",
+    title: "Natural Hazards Cover: Which Charity Buildings Qualify?",
+    excerpt: "How Natural Hazards Commission cover applies to charity-owned houses, flats and rest homes, why halls, churches and offices rely on their own policy, and what to check with your insurer.",
+    date: "2026-11-15",
+    author: 'The CharityInsurance Crew',
+    readTime: "6 min read",
+    category: "Property Cover",
+    image: "https://images.unsplash.com/photo-1568605114967-8130f3a36994?auto=format&fit=crop&w=1920&q=80",
+    content: `
+<p>Many charities own a mix of buildings: a hall or church, an office, perhaps an op shop, and sometimes a house, a block of flats or a rest home. After an earthquake, flood or landslide, those buildings can be treated very differently. Some come with government-backed natural hazard cover through the Natural Hazards Commission Toka Tū Ake (NHC). Others rely entirely on the organisation's own insurance policy. Knowing which is which matters when you set sums insured and plan for a bad event.</p>
+
+<h2>What NHCover Is</h2>
+
+<p>NHCover is the cover provided under the <a href="https://legislation.govt.nz/act/public/2023/1/en/latest/" target="_blank" rel="noopener noreferrer">Natural Hazards Insurance Act 2023</a>. NHC's <a href="https://www.naturalhazards.govt.nz/insurance-and-claims/about-nhcover/" target="_blank" rel="noopener noreferrer">About NHCover page</a> explains that it applies where there is a home insurance policy that includes fire insurance, and that a levy collected through that premium funds access to it. It covers a "dwelling", which NHC describes as residential premises that are self-contained and used, or capable of being used, as a home or holiday home. A dwelling can be a stand-alone house or one of a group of flats, units or apartments, and each home in a multi-unit building is covered separately.</p>
+
+<p>NHC states that the building cover cap is generally $300,000 plus GST per dwelling. Land cover is limited: it applies to land under the home, land within 8 metres of it and the main access way up to 60 metres away, with separate maximums of $50,000 plus GST for retaining walls and $25,000 plus GST for bridges and culverts. NHC does not insure bare land without an insured home on it, and it does not pay for consequential losses or temporary accommodation. Anything above those limits depends on your private policy.</p>
+
+<h2>Charity Buildings That May Qualify</h2>
+
+<p>Because NHCover follows the use of the building rather than the type of owner, a charity or trust can hold residential property that falls within it. Examples include houses owned by a housing trust and let to tenants, a manse or vicarage, a caretaker's cottage on a camp or church site, and supported living homes where residents live on an ongoing basis. Whether a particular building qualifies depends on the definitions in the Act, so treat these as questions to ask your insurer rather than conclusions.</p>
+
+<p>Rest homes are an important case. Section 6(2) of the Act treats buildings used for long-term accommodation for the elderly as dwellings, and NHC states that long-term elderly accommodation such as a rest home is treated as a dwelling for claims for damage that first occurred on or after 1 July 2024. Section 6(11) excludes buildings used primarily for non-accommodation purposes, and gives a hospital as an example, so a facility that combines rest home care with hospital-level care should confirm with its insurer how each part is treated.</p>
+
+<h2>Buildings That Do Not Qualify</h2>
+
+<p>Halls, churches, offices, shops, sports pavilions and community centres are not dwellings, so NHCover does not apply to them. Their natural hazard cover comes only from the organisation's own policy, which makes the policy terms far more important for those buildings.</p>
+
+<p>Some accommodation is also excluded. Section 6(11) of the Act excludes temporary or transient accommodation, meaning stays of less than 28 days. That may affect night shelters, short-stay emergency housing, backpacker-style accommodation and camps where groups stay for a few nights at a time. If your organisation runs any of these, ask your insurer how the building is classified.</p>
+
+<h2>Mixed-Use Buildings</h2>
+
+<p>Charities often own buildings that combine uses, such as a flat above an op shop or a caretaker's apartment attached to a hall. Section 8 of the Act defines a mixed-use building as one whose residential percentage is less than 50%. In that case NHCover applies to the dwellings in the building and related common property, but not to the non-residential part. An example in section 20 of the Act explains that the share of a building used as a shop is not covered because the shop is not a residential building. The organisation's own policy needs to carry the rest.</p>
+
+<h2>How Claims Work</h2>
+
+<p>NHC's <a href="https://naturalhazards.govt.nz/insurance-and-claims/claims/make-a-new-claim" target="_blank" rel="noopener noreferrer">claims page</a> says that in most cases you should claim through your private insurer, who usually handles the claim for NHC. Brokers can also lodge a claim for you if you authorise them. NHC asks owners of buildings with more than 10 units to call 0800 DAMAGE directly. If you are not sure who insures a building, NHC will take a report of the damage, but it says the claim will not be progressed until you have identified your insurer and lodged a claim with them.</p>
+
+<p>NHC also states that NHCover does not apply to any building that did not have a valid home insurance policy including fire cover at the time of the natural disaster. A residential property left off the organisation's insurance schedule, or insured under the wrong kind of policy, may have no NHCover at all.</p>
+
+<h2>What to Check With Your Insurer</h2>
+
+<p>A short review of your property schedule can reveal gaps before an event does. Ask your insurer or broker:</p>
+
+<ul>
+<li>which of your buildings are insured as residential and attract NHCover, and which are not;</li>
+<li>for each residential building, how the private policy responds to damage above the NHC building cap;</li>
+<li>for halls, churches, offices and other non-residential buildings, what natural hazard events the policy covers, what excess applies to natural hazard damage, and how that excess is calculated;</li>
+<li>how mixed-use buildings and any short-stay accommodation are classified;</li>
+<li>whether sums insured have been reviewed recently, since NHC's cap does nothing to fix an out-of-date sum insured on a non-residential building.</li>
+</ul>
+
+<p>It is also worth checking what happens to your activities if a building is out of action. NHC does not pay for temporary accommodation, and many charities rely on a building to deliver services or earn hire income. Business interruption cover, where your policy includes it, is designed for that kind of loss. Our guide to <a href="/blog/charity-property-underinsurance-nz/">underinsured charity buildings</a> covers how to check a sum insured, and if you own an older masonry hall or church, see our article on <a href="/blog/earthquake-prone-building-changes-halls-churches/">the earthquake-prone building changes</a>.</p>
+
+<h2>Get Your Property Cover Reviewed</h2>
+
+<p>If your organisation owns both residential and community buildings, a specialist can check how each one is insured and where the gaps are. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Natural Hazards Insurance Act 2023, sections 6, 8, 9 and 20; Natural Hazards Commission Toka Tū Ake, About NHCover and Make a new claim. Checked 15 November 2026.</em></p>
+`,
+  },
+  {
+    slug: "earthquake-prone-building-changes-halls-churches",
+    title: "Earthquake-Prone Building Changes: What Hall and Church Owners Need to Know",
+    excerpt: "The earthquake-prone building system is changing. What the 2026 amendment and MBIE's draft guidance mean for community halls and churches, deadlines and extensions, and your property insurance.",
+    date: "2026-11-15",
+    author: 'The CharityInsurance Crew',
+    readTime: "6 min read",
+    category: "Property Cover",
+    image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80",
+    content: `
+<p>For many churches, community trusts and clubs, an earthquake-prone building notice has been one of the largest liabilities on the balance sheet: a strengthening bill the organisation could not fund and a deadline it could not meet. The rules are now changing. Parliament has passed the Building (Earthquake-prone Buildings) Amendment Act 2026, and the Ministry of Business, Innovation and Employment (MBIE) is consulting on how the new system will work in practice. Here is what has changed, what has not, and what it means for your insurance.</p>
+
+<h2>What Has Changed</h2>
+
+<p>MBIE's <a href="https://www.mbie.govt.nz/about/news/have-your-say-on-draft-earthquake-prone-building-guidance" target="_blank" rel="noopener noreferrer">announcement of 27 October 2026</a> says the new system applies from 1 July 2027. Under it, only unreinforced masonry buildings and buildings three storeys or taller made of heavy materials can be designated as earthquake-prone, and the system applies only in medium and high seismic zones.</p>
+
+<p>MBIE's <a href="https://www.mbie.govt.nz/dmsdocument/32708-draft-earthquake-prone-building-legislation-and-methodology-guidance-pdf" target="_blank" rel="noopener noreferrer">draft legislation and methodology guidance</a> adds detail:</p>
+
+<ul>
+<li>From 26 September 2026, earthquake-prone buildings in low seismic zones (Auckland, Northland and the Chatham Islands) ceased to be earthquake-prone. Councils must notify owners and remove those buildings from the register, and no new earthquake-prone buildings can be designated in those areas.</li>
+<li>New Building Standard (%NBS) ratings will no longer be used to identify earthquake-prone buildings.</li>
+<li>From 1 July 2027 councils must reassess existing earthquake-prone buildings. Buildings that fall outside the new categories lose their status, and those that remain in scope receive an updated notice setting out their category and remediation requirement.</li>
+<li>Buildings newly designated as earthquake-prone in coastal Otago have a 25-year deadline.</li>
+</ul>
+
+<p>When the reform was first announced, MBIE's <a href="https://www.mbie.govt.nz/about/news/earthquake-prone-building-system-changes-announced" target="_blank" rel="noopener noreferrer">September 2025 announcement</a> estimated that about 55% of earthquake-prone buildings, around 2,900, would be removed from the system.</p>
+
+<h2>What Remediation Looks Like Now</h2>
+
+<p>The draft guidance replaces the single strengthening standard with requirements that depend on the building's category, height and location. They range from registering and signing the building with no deadline (for some one and two storey buildings outside urban centres), through securing unreinforced masonry facades, parapets and ornaments, to a targeted retrofit for larger buildings. Full or partial demolition also satisfies the requirement if it removes every part of the building that makes it earthquake-prone.</p>
+
+<p>Two points are especially relevant to churches. The draft guidance notes that steeply pitched roofs, which are common in churches, can count as an extra storey, which can affect a building's category. And where a building is a heritage building, Heritage New Zealand must be given a copy of the earthquake-prone building notice.</p>
+
+<h2>Deadlines and Extensions</h2>
+
+<p>Deadlines still run from the date of the original notice, and the draft guidance states that existing deadlines do not change. Notices issued before 26 November 2024 received an automatic four-year extension under the earlier amendment. Under the new system, owners can apply for further extensions of up to 15 years in total. Councils decide whether to grant one and on what conditions, and the draft guidance lists the matters they must consider, including the ownership structure, the cost and complexity of the work, steps already taken and heritage status. For a volunteer-run trust with limited funds, that list is worth reading closely before applying.</p>
+
+<p>The guidance is a draft. MBIE is consulting on it from 27 October to 4 December 2026 and plans formal consultation on secondary legislation in early 2027, so details may change before 1 July 2027.</p>
+
+<h2>What It Means for Your Insurance</h2>
+
+<p>Removing a building from the earthquake-prone register changes its legal status, not its construction. An unreinforced masonry hall in Auckland is the same building it was in August. Insurers make their own assessment of a building's risk, so do not assume that a change in status will change your terms or premium. Talk to your insurer or broker instead, and work through these points with them:</p>
+
+<ul>
+<li>If a notice is withdrawn, replaced or updated, tell your insurer and pass on any engineering assessment you hold. Check your policy wording for what it asks you to disclose.</li>
+<li>Ask whether the sum insured allows for demolition, clearance and the cost of rebuilding to the standards that will apply at the time, rather than the building's market value.</li>
+<li>If you go ahead with facade securing or a retrofit, check how your property and liability policies respond while contractors are on site, what the contractor's own insurance covers, and whether any conditions apply if the building is closed or unoccupied during the works.</li>
+<li>If the board decides to demolish part or all of a building, check what happens to its insurance, and whether the organisation can keep running its activities elsewhere in the meantime.</li>
+</ul>
+
+<p>Decisions about strengthening, extensions and demolition are among the biggest a board will make, and they can be contested by members, congregations or heritage interests. Trustee liability cover is designed to respond to claims about governance decisions. See our guide to <a href="/blog/trustee-liability-charity-nz/">trustee liability</a> and our article on <a href="/blog/charity-property-underinsurance-nz/">underinsured charity buildings</a>. Community buildings are not covered by the Natural Hazards Commission, so our guide to <a href="/blog/natural-hazards-cover-charity-buildings/">natural hazards cover for charity buildings</a> is also worth a read.</p>
+
+<h2>What to Do Now</h2>
+
+<p>Find your current notice and any engineering reports, and note your deadline. Read MBIE's draft guidance and consider making a submission before 4 December 2026 if your building is affected. Watch for your council's updated notice after 1 July 2027. And put an insurance review on the agenda for the same board meeting where you discuss the building.</p>
+
+<p>charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including owners of older halls and churches. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Ministry of Business, Innovation and Employment, Have your say on draft earthquake-prone building guidance (27 October 2026), Draft earthquake-prone building legislation and methodology guidance (version 0.1), and Earthquake-prone building system changes announced (29 September 2025). Checked 15 November 2026.</em></p>
 `,
   },
 ];
