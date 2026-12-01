@@ -13,53 +13,62 @@ export interface BlogPost {
 export const blogPosts: BlogPost[] = [
   {
     slug: 'trustee-liability-charity-nz',
-    title: 'Are Your Trustees Personally Liable? What Every NZ Charity Should Know',
-    excerpt: 'Charitable status is not a legal shield. Trustees and committee members can face personal financial exposure for governance decisions — and most don\'t know it until something goes wrong.',
-    date: '2026-04-28',
+    title: "Are Your Trustees Personally Liable? What Every Charity Board Should Know",
+    excerpt: "Charitable status is not a legal shield. The duties board members carry, what changed for incorporated societies, and how trustee liability cover responds to claims against individuals.",
+    date: '2026-12-01',
     author: 'The CharityInsurance Crew',
     readTime: '7 min read',
     category: 'Governance & Compliance',
     image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1920&q=80',
     content: `
-<p>Ask most charity trustees whether they could personally lose money if their organisation is sued, and the answer is usually: "We\'re a charity — that can\'t happen to us." Unfortunately, it can. And it does.</p>
+<p>Ask most charity trustees whether they could personally be caught up in a claim against their organisation, and many will say that being a charity rules it out. It does not. Charitable status brings tax benefits and public credibility, but it is not a shield for the individuals who govern the organisation. The people on the board carry duties, and claims about how those duties were carried out can be made against them.</p>
 
-<h2>The Myth of Charitable Protection</h2>
-<p>Charitable registration with Charities Services (charities.govt.nz) provides tax benefits and public credibility. It does not provide personal liability protection to individual trustees, board members, or committee members. That protection requires something else: insurance.</p>
+<h2>Charitable Status Is Not a Shield</h2>
+<p>Registration with Charities Services is about the organisation's purposes and reporting. It does not change the legal duties of the people who run it. Depending on the organisation's structure, those duties come from the Charities Act 2005, the Trusts Act 2019, the Incorporated Societies Act 2022 or the organisation's own rules, and they sit alongside obligations in areas such as employment, health and safety and privacy that apply to any employer or organisation.</p>
 
-<p>Under New Zealand law, trustees of incorporated and unincorporated charitable organisations can face personal liability for:</p>
+<p>Claims that can reach board members include allegations about:</p>
 <ul>
-<li>Governance decisions that lead to financial loss</li>
-<li>Employment disputes — including personal grievance claims against the organisation</li>
-<li>Health and safety failures under the Health and Safety at Work Act 2015</li>
-<li>Privacy breaches under the Privacy Act 2020</li>
-<li>Regulatory investigations by Charities Services for compliance failures</li>
-<li>Wrongful acts alleged by beneficiaries, donors, or third parties</li>
+<li>governance decisions that led to financial loss;</li>
+<li>how employment matters such as restructures, dismissals or complaints were handled at board level;</li>
+<li>failures in health and safety oversight;</li>
+<li>how personal information was protected and how a breach was handled;</li>
+<li>compliance failures that draw a regulator's attention;</li>
+<li>decisions about funds, grants and assets that a funder, member or beneficiary disputes.</li>
 </ul>
 
-<h2>The Incorporated Societies Act 2022 Changed Things</h2>
-<p>The Incorporated Societies Act 2022 — which came into full effect in 2023 — introduced significantly stronger duties for officers of incorporated societies (which includes many charities, sports clubs, and community organisations). Officers now have explicit duty-of-care obligations, and personal liability for breaches is expressly contemplated in the legislation.</p>
-<p>This is a material change. Any incorporated society that hasn\'t reviewed its D&O/Trustee Liability cover since 2022 should do so promptly.</p>
-
-<h2>What Is Trustee Liability Insurance?</h2>
-<p>Trustee Liability insurance (also called Directors & Officers or D&O insurance in the commercial sector) protects individual trustees, board members, and committee members from personal financial loss arising from claims made against them in their governance roles. It covers:</p>
+<h2>Officer Duties Under the Incorporated Societies Act 2022</h2>
+<p>For incorporated societies, the duties are now set out in statute. The Companies Office's guide to <a href="https://is-register.companiesoffice.govt.nz/help-centre/running-your-incorporated-society/committees-and-officers/" target="_blank" rel="noopener noreferrer">committees and officers</a> explains that every society must have a committee of at least 3 people, that each committee member is an officer, and that others can also be officers if they hold a position that allows them to exercise significant influence over the management or administration of the society. It lists six officer duties, set out in sections 54 to 61 of the Act. An officer must:</p>
 <ul>
-<li>Legal defence costs (which can run to tens of thousands of dollars even where no wrongdoing occurred)</li>
-<li>Damages awarded against the individual</li>
-<li>Investigation costs from regulatory enquiries</li>
-<li>Settlement costs</li>
+<li>act in good faith and in the best interests of the society;</li>
+<li>exercise powers for proper purposes only;</li>
+<li>comply with the Act and the society's constitution;</li>
+<li>exercise reasonable care and diligence;</li>
+<li>not create a substantial risk of serious loss to creditors;</li>
+<li>not incur an obligation the officer does not reasonably believe the society can perform.</li>
 </ul>
+<p>The same guide explains that officers must consent and certify in writing that they are not disqualified, and that the grounds for disqualification include being disqualified from being an officer of a charitable entity.</p>
 
-<h2>Real-World Scenarios</h2>
-<p><strong>Scenario 1 — Employment dispute:</strong> A charity employs five paid staff. One is made redundant during a restructure. The employee files a personal grievance claim against both the organisation and the board chair personally, alleging procedural unfairness. Without Trustee Liability cover, the board chair funds their own legal defence.</p>
-<p><strong>Scenario 2 — Grant mismanagement:</strong> A community trust receives a $300,000 government grant. Due to inadequate controls, a portion is misapplied to non-approved activities. Charities Services investigates and the funder seeks recovery. The trustees are named personally in the recovery action.</p>
-<p><strong>Scenario 3 — H&S prosecution:</strong> A volunteer is seriously injured at a community event. Worksafe investigates and determines the organisation failed to adequately manage health and safety risks. The trustees are named in the prosecution alongside the organisation.</p>
+<p>The deadline to move across to the new Act has passed. The Companies Office's page on <a href="https://is-register.companiesoffice.govt.nz/help-centre/getting-started/how-recent-law-changes-affect-incorporated-societies/" target="_blank" rel="noopener noreferrer">how recent law changes affect incorporated societies</a> states that the 2022 Act came into force on 5 October 2023 and that any society that did not reregister by 5 April 2026 has been removed from the register. A removed society ceases to legally exist, and the Companies Office warns that when a society loses its separate legal identity, members could be held personally liable for the society's debts, financial obligations or leases. Removed societies can apply to be restored before 6 April 2032. If your organisation was removed, this is the most urgent liability issue on the board's agenda, and our article on <a href="/blog/incorporated-societies-re-registration-what-happened/">what happened at re-registration</a> covers the next steps.</p>
 
-<h2>The Cost of Cover vs. the Cost of Not Having It</h2>
-<p>Trustee Liability insurance for a small to mid-sized charity typically costs between $800 and $3,000 per year depending on the organisation\'s size, activities, and revenue. The cost of an uninsured legal defence? Typically $20,000–$80,000 before a case gets anywhere near a hearing.</p>
+<h2>What Trustee Liability Insurance Does</h2>
+<p>Trustee liability insurance, also called management liability or directors and officers (D&amp;O) insurance, is designed to protect the individuals who govern an organisation, and often the organisation itself, against claims about how they carried out their roles. Depending on the wording, it can cover:</p>
+<ul>
+<li>legal defence costs, which can be significant even when a claim fails;</li>
+<li>damages or settlements the insured person is legally liable to pay;</li>
+<li>costs of responding to a regulator's investigation or inquiry.</li>
+</ul>
+<p>Policies differ in what they exclude, how they define a claim, who counts as an insured person, and whether they respond to employment, health and safety or privacy matters or leave those to separate covers. Ask specifically how the policy treats fines and penalties as opposed to defence costs. Read the definitions and exclusions, not just the policy summary.</p>
+
+<h2>How Claims Can Arise</h2>
+<p>A restructure leads to a personal grievance against the organisation, and an affected employee also complains about how the board handled it. A trust receives a large grant, some of it is spent outside the grant conditions, and the funder seeks repayment and questions the board's oversight. A volunteer is injured at an event, and the regulator investigates whether the organisation and its officers met their health and safety duties. In each case the board needs legal advice quickly, and trustee liability cover is designed to respond to the cost of that advice and any resulting claim, subject to its terms. Our articles on <a href="/blog/expanded-officer-definition-trustee-liability/">who counts as an officer</a> and <a href="/blog/health-and-safety-law-changes-volunteer-groups/">health and safety duties for volunteer groups</a> go into more detail.</p>
 
 <h2>What to Do Next</h2>
-<p>Talk to a specialist charity insurance broker. They can review your current cover, identify gaps, and structure Trustee Liability insurance that fits your organisation\'s size and risk profile. If you\'re not sure whether your current policy includes D&O or Trustee Liability — check now, not when you need it.</p>
-    `,
+<p>Check whether your organisation holds trustee or management liability cover, who it insures, and when it was last reviewed against how the organisation operates now. If you are an incorporated society, confirm your registration status on the register. Then talk to a specialist about the gaps.</p>
+
+<p>charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including trustee and management liability for charity boards. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Companies Office, Committees and officers, and How recent law changes affect incorporated societies. Checked 1 December 2026.</em></p>
+`,
   },
   {
     slug: 'volunteer-insurance-nz-what-acc-doesnt-cover',
@@ -561,53 +570,56 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'marae-insurance-nz',
-    title: 'Marae and Iwi Trust Insurance: What Every Kaitiaki Should Know',
-    excerpt: 'Marae and iwi trusts manage assets of profound cultural and financial significance. Insurance that protects those assets — from wharenui to commercial farms — requires specialist advice.',
-    date: '2026-05-02',
+    title: "Marae and Iwi Trust Insurance: What Every Kaitiaki Should Know",
+    excerpt: "Marae and iwi trusts manage assets of deep cultural and financial significance. How governance structures, wharenui valuation, natural hazards and commercial assets shape their insurance.",
+    date: '2026-12-01',
     author: 'The CharityInsurance Crew',
     readTime: '7 min read',
     category: 'Organisation Types',
     image: 'https://images.unsplash.com/photo-1524494914823-8a0a5b25db48?auto=format&fit=crop&w=1920&q=80',
     content: `
-<p>Marae and iwi trusts occupy a distinctive place in New Zealand's community and charitable landscape. They manage assets of profound cultural, spiritual, and economic significance — from the wharenui and wāhi tapu of the marae complex to farms, commercial properties, fisheries quota, and papakāinga housing. The insurance needs of these organisations reflect this complexity, and generic commercial or charity policies rarely provide adequate protection.</p>
+<p>Marae and iwi trusts look after assets of deep cultural, spiritual and economic significance, from the wharenui and wharekai of the marae complex to farms, commercial property, fisheries interests and papakāinga housing. Their insurance needs reflect that range, and a generic commercial or charity policy rarely fits all of it.</p>
 
-<h2>Understanding the Legal Structures</h2>
-<p>The first step in any insurance review for a marae or iwi organisation is understanding the applicable legal structure. Different structures create different governance liability profiles and different insurance needs:</p>
+<h2>Understanding the Legal Structure</h2>
+<p>The first step in any insurance review for a marae or iwi organisation is to be clear about its legal structure, because that shapes who carries governance duties and who needs to be insured. Common structures include:</p>
 <ul>
-<li><strong>Māori incorporations</strong> under Te Ture Whenua Māori Act 1993 have trustees with significant governance obligations to beneficial owners</li>
-<li><strong>Post-settlement governance entities (PSGEs)</strong> managing Treaty settlement assets have complex commercial, cultural, and governance responsibilities</li>
-<li><strong>Marae committees and incorporated societies</strong> fall under the Incorporated Societies Act 2022 and carry officer duty obligations</li>
-<li><strong>Charitable trusts with Māori purposes</strong> are subject to the Charities Act 2005 and the Trusts Act 2019</li>
+<li>Māori land trusts, whose trustees care for and manage whenua on behalf of the landowners;</li>
+<li>Māori incorporations, which are run by a committee of management elected by the shareholders;</li>
+<li>marae committees and other groups registered as incorporated societies;</li>
+<li>charitable trusts with Māori purposes, which may also be registered charities;</li>
+<li>entities set up to hold and manage Treaty settlement assets, often with commercial subsidiaries.</li>
 </ul>
-<p>Each of these structures has different governance liability exposure, different reporting obligations, and different insurance implications. A specialist broker will identify the applicable structure and ensure cover is appropriate.</p>
+<p>The Māori Land Court's guidance on <a href="https://www.maorilandcourt.govt.nz/en/maori-land/manage-your-land/appoint-trustees-or-committee" target="_blank" rel="noopener noreferrer">trustees and committee members</a> explains that Māori trustees and committee of management members are responsible for caring for and managing whenua on behalf of landowners, and that landowners nominate trustees and elect committee members, who are then confirmed and appointed by a judge or registrar. The Court's page on <a href="https://www.maorilandcourt.govt.nz/en/maori-land/manage-your-land/review-or-change-and-incorporation" target="_blank" rel="noopener noreferrer">reviewing or changing an incorporation</a> notes that a shareholder can apply to remove a committee member on grounds that include failing to carry out their duties satisfactorily or breaching the Act or the incorporation's constitution.</p>
+<p>Where a marae committee is an incorporated society, the Companies Office's guide to <a href="https://is-register.companiesoffice.govt.nz/help-centre/running-your-incorporated-society/committees-and-officers/" target="_blank" rel="noopener noreferrer">committees and officers</a> sets out six duties that every officer owes, including acting in good faith and in the best interests of the society, and exercising reasonable care and diligence. Each structure carries different duties and reporting obligations, so the insurance programme needs to match the entity, or entities, actually in place.</p>
 
 <h2>Insuring Wharenui and Marae Buildings</h2>
-<p>The buildings of the marae complex — wharenui, wharekai, wharepaku, and other structures — present a unique insurance challenge. Their significance is not purely financial: they represent whakapapa, history, and community identity. When they are damaged, the loss cannot be measured in replacement cost alone.</p>
-<p>Despite this, adequate financial protection must be in place. For wharenui and other culturally significant buildings, a sum insured based on standard construction rates will almost certainly be inadequate. The reinstatement of carved pou, tukutuku panels, kōwhaiwhai ceilings, and other taonga features requires specialist craftspeople — kaiwhakairo, kairaranga — whose skills are not reflected in standard building cost rates.</p>
-<p>Heritage and cultural reinstatement cover, arranged through specialist underwriters including some Lloyd's syndicates, is the appropriate solution. This provides agreed-value cover that reflects the actual cost of reinstatement using culturally appropriate methods and materials.</p>
+<p>The buildings of the marae complex, including the wharenui, wharekai and wharepaku, are hard to value. Their significance is not purely financial: they carry whakapapa, history and community identity, and that loss cannot be measured in replacement cost alone.</p>
+<p>Financial protection still has to be adequate. A sum insured based on standard construction rates is unlikely to reflect the cost of reinstating carved pou, tukutuku panels, kōwhaiwhai and other taonga features, which needs specialist practitioners such as kaiwhakairo and kairaranga. Ask your insurer or broker how the policy deals with these features, whether a specialist valuation is needed, and whether the cover is on a reinstatement or an agreed value basis.</p>
+<p>Natural hazard damage is another point to check. The Natural Hazards Commission's <a href="https://www.naturalhazards.govt.nz/insurance-and-claims/about-nhcover/" target="_blank" rel="noopener noreferrer">About NHCover page</a> explains that NHCover applies to dwellings, defined as self-contained residential premises used, or capable of being used and intended to be used, as a home or holiday home. A wharenui or wharekai is not a dwelling, so damage to it from an earthquake, flood or landslide depends on the marae's own policy. Papakāinga homes may be dwellings, depending on how they are used and insured. Our guide to <a href="/blog/natural-hazards-cover-charity-buildings/">natural hazards cover for charity buildings</a> explains the difference.</p>
 
 <h2>Public Liability for Hui and Tangihanga</h2>
-<p>Marae host gatherings of significant scale — hui, tangihanga, kapa haka events, and community celebrations that can draw hundreds or thousands of people. Each of these events creates public liability exposure. If a visitor is injured on the marae grounds, in the wharenui, or during an event, a public liability claim can arise.</p>
-<p>Food served at hui and tangihanga also creates product liability exposure. Most marae public liability policies will include this, but it is worth confirming explicitly with your broker — particularly for large-scale events involving external caterers or fundraising food sales.</p>
+<p>Marae host gatherings that can draw hundreds or thousands of people, including hui, tangihanga, kapa haka events and community celebrations. If a visitor is injured on the grounds or during an event, or their property is damaged, a liability claim can follow.</p>
+<p>Food served at hui and tangihanga also raises product liability questions. Confirm with your insurer that your liability cover includes food you serve or sell, particularly for large events that use external caterers or include fundraising food sales. Our article on <a href="/blog/fundraising-food-stalls-food-act-rules/">food rules for fundraisers</a> covers the regulatory side, and if you hire out the wharekai or other buildings, see our guide to <a href="/blog/hiring-out-community-hall-insurance/">hiring out a community building</a>.</p>
 
-<h2>Commercial Assets: Farms, Property, and Enterprises</h2>
-<p>Many iwi and large Māori trusts manage commercial assets alongside their cultural and charitable activities. These might include:</p>
+<h2>Commercial Assets: Farms, Property and Enterprises</h2>
+<p>Many iwi and larger Māori trusts manage commercial assets alongside their cultural and charitable activities. These might include:</p>
 <ul>
-<li>Farm operations — requiring rural liability, farm buildings, livestock, and machinery cover</li>
-<li>Commercial property — requiring commercial building, public liability, and loss of rent cover</li>
-<li>Fisheries and aquaculture — requiring marine liability and commercial marine property cover</li>
-<li>Tourism and hospitality ventures — requiring public liability, professional indemnity, and business interruption</li>
-<li>Forestry operations — requiring specific forestry liability and property cover</li>
+<li>farming operations, which need rural liability, farm buildings, livestock and machinery cover;</li>
+<li>commercial property, which needs building, liability and loss of rent cover;</li>
+<li>fisheries and aquaculture interests, which need marine liability and property cover;</li>
+<li>tourism and hospitality ventures, which need liability and business interruption cover;</li>
+<li>forestry, which needs cover suited to forestry operations and plantations.</li>
 </ul>
-<p>Each of these activities requires specific insurance consideration that is distinct from charitable and community activity cover. A comprehensive insurance programme for an iwi or large Māori organisation requires a broker who can address the full spectrum without gaps between commercial and charitable covers.</p>
+<p>Each of these needs its own insurance consideration, separate from the cover for charitable and community activities. The aim is a programme with no gaps between the commercial and the charitable parts of the organisation.</p>
 
-<h2>Trustee Liability for Māori Governance Structures</h2>
-<p>The governance obligations of trustees of Māori organisations are significant. Trustees of Māori incorporations under Te Ture Whenua Māori Act have duties of care and loyalty to their beneficial owners. PSGEs managing Treaty settlement assets carry governance responsibilities commensurate with the scale of those assets. Where structures are incorporated societies under the Incorporated Societies Act 2022, officer duties are explicit and personal liability for governance failures is contemplated.</p>
-<p>D&O or Trustee Liability insurance protects the individuals who serve in these governance roles from personal financial exposure arising from claims related to their governance decisions. Given the scale of assets many iwi organisations manage, adequate indemnity limits are important — $1M or $2M may be insufficient for larger organisations managing multi-million-dollar asset bases.</p>
+<h2>Governance Liability</h2>
+<p>Trustees and committee members of Māori organisations can face claims from beneficial owners, shareholders, members or others about how they carried out their roles, and as the Māori Land Court's guidance shows, there are formal routes for owners and shareholders to challenge how a trust or incorporation is run. Trustee or management liability insurance is designed to protect the individuals in these roles from the cost of defending and settling such claims, subject to its terms. The right limit depends on the size of the asset base and the activities involved, so it should be reviewed as the organisation grows. Our guide to <a href="/blog/trustee-liability-charity-nz/">trustee liability</a> explains how this cover works.</p>
 
-<h2>Finding the Right Broker</h2>
-<p>Specialist insurance for marae and iwi organisations requires a broker with experience across both the Māori land and trust sector and the specialist NFP insurance market. CharityInsurance.co.nz can match your organisation with a personally vetted broker who understands the unique considerations of Māori governance and cultural asset protection. <a href="/contact/">Contact us for a free referral</a>.</p>
-    `,
+<h2>Get Specialist Help</h2>
+<p>Insurance for marae and iwi organisations benefits from someone who understands both Māori governance structures and the not-for-profit insurance market. charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations. <a href="/contact/">Get a Quote</a> and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Māori Land Court, Trustees and committee members, and Review or change an incorporation; Companies Office, Committees and officers; Natural Hazards Commission Toka Tū Ake, About NHCover. Checked 1 December 2026.</em></p>
+`,
   },
   {
     slug: 'disability-support-insurance-nz',
@@ -1909,6 +1921,140 @@ export const blogPosts: BlogPost[] = [
 <p>charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including owners of older halls and churches. Get a Quote and a specialist will be in touch within one business day.</p>
 
 <p><em>Sources: Ministry of Business, Innovation and Employment, Have your say on draft earthquake-prone building guidance (27 October 2026), Draft earthquake-prone building legislation and methodology guidance (version 0.1), and Earthquake-prone building system changes announced (29 September 2025). Checked 15 November 2026.</em></p>
+`,
+  },
+  {
+    slug: "op-shop-second-hand-goods-safety-rules",
+    title: "Op Shops and Donated Goods: The Safety Rules for Second-Hand Sales",
+    excerpt: "Cots, baby walkers, children's nightwear, toys and electrical appliances come with safety rules even when they are donated. What charity shops need to check, and where insurance fits.",
+    date: "2026-12-01",
+    author: 'The CharityInsurance Crew',
+    readTime: "7 min read",
+    category: "Risk Management",
+    image: "https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?auto=format&fit=crop&w=1920&q=80",
+    content: `
+<p>Op shops and charity shops run on donated goods, and most of what comes through the door is clothing, books and kitchenware that carries little risk. A small share of donations is different. A second-hand cot, a baby walker, a box of toddler toys or an old heater can injure someone if it is unsafe, and some of these items are covered by legal standards that apply whether the goods are new or used. Getting this right protects the people who buy from you, keeps the shop on the right side of the law and supports the organisation's insurance position if something does go wrong.</p>
+
+<h2>Products With Safety Standards That Apply Second-Hand</h2>
+
+<p>Product safety standards are set under the Fair Trading Act 1986 and enforced in the market by the Commerce Commission. Several of them expressly apply to second-hand goods. The Commerce Commission's guidance on <a href="https://www.comcom.govt.nz/consumers/dealing-with-typical-situations/selling-goods-privately/" target="_blank" rel="noopener noreferrer">selling goods privately</a> states that the second-hand products the product safety standards apply to are household cots, children's nightwear and baby walkers.</p>
+
+<p>For each of these, the rules reach well beyond retailers:</p>
+
+<ul>
+<li>The Commission's <a href="https://www.comcom.govt.nz/business/your-obligations-as-a-business/product-safety-standards/household-cots/" target="_blank" rel="noopener noreferrer">household cots guidance</a> says the standard applies to new and second-hand cots, and to retailers, importers, distributors, manufacturers and private sellers, including cots sold in a shop, at a garage sale or market, or online. Offering a cot for lease, rent or as a gift is also a type of supply. Folding cots, carry cots, cradles and bassinets are outside this standard, and antique or collectible cots are excluded only if they carry the prescribed warning label.</li>
+<li>The <a href="https://www.comcom.govt.nz/business/your-obligations-as-a-business/product-safety-standards/baby-walkers/" target="_blank" rel="noopener noreferrer">baby walkers guidance</a> says the standard applies to all new and second-hand baby walkers, including those sold at a shop, a garage sale, a market or online.</li>
+<li>The <a href="https://www.comcom.govt.nz/business/your-obligations-as-a-business/product-safety-standards/childrens-nightwear/" target="_blank" rel="noopener noreferrer">children's nightwear guidance</a> covers retailers selling new or used children's nightwear and individuals offering second-hand children's nightwear at markets or online. It warns that some older garments do not meet any of the design or flammability requirements of the standard.</li>
+</ul>
+
+<p>The cot standard is detailed. It sets bar spacing of between 50mm and 95mm, a maximum gap of 20mm between the mattress and the sides or ends, rules on fasteners and protrusions, and a ban on footholds a child could use to climb out. A volunteer sorting donations cannot easily confirm that an older cot meets all of these. The Commission's advice to suppliers is plain: if you have any concern about the safety of a cot, do not sell it.</p>
+
+<h2>Toys for Under-Threes</h2>
+
+<p>The children's toy standard applies to toys manufactured, designed, labelled or marketed for children up to and including 36 months of age, and is aimed at choking hazards: toys or parts small enough to be swallowed or inhaled, and battery compartments that are too easy to open. The Commission's <a href="https://www.comcom.govt.nz/business/your-obligations-as-a-business/product-safety-standards/childrens-toys/" target="_blank" rel="noopener noreferrer">children's toys guidance</a> says the standard applies to anyone in trade who supplies new or second-hand toys, and does not apply to private sellers of second-hand toys. It also says a "not for children under 36 months" label cannot be used to avoid the rules for a toy that is clearly designed for an infant, such as a rattle.</p>
+
+<p>Whether a particular op shop is "in trade" is a legal question, and the answer may depend on how the shop operates. The Commission's private-sales guidance gives an example of someone who is not in trade when reselling books bought for personal use, but who is in trade when selling jewellery made for sale. A charity shop that sells to the public every week is a long way from a one-off garage sale, so it makes sense to take advice rather than assume the toy rules do not apply. The simplest policy is to treat baby toys the same way as cots: if a volunteer cannot be confident a toy is safe, it does not go on the shelf.</p>
+
+<h2>Banned Goods and Recalls</h2>
+
+<p>Separately from the standards, the Minister of Commerce and Consumer Affairs can declare goods unsafe by notice. Product Safety's <a href="https://www.productsafety.govt.nz/for-businesses/making-sure-products-are-safe/unsafe-goods-notices" target="_blank" rel="noopener noreferrer">unsafe goods notices page</a> lists the current notices, which include candles and candlewicks containing lead, chainsaws without a chain brake, rubber and PVC hot water bottles that do not meet the required standards, some inclined infant sleep products, children's toys containing lead above the specified threshold, and small high-powered magnet sets. The Commission's private-sales guidance states that unsafe goods must not be sold second hand.</p>
+
+<p>Penalties are significant. Product Safety's <a href="https://www.productsafety.govt.nz/for-businesses/making-sure-products-are-safe/mandatory-product-safety-standards" target="_blank" rel="noopener noreferrer">mandatory product safety standards page</a> states that supplying goods that do not comply with a product safety standard can lead to a fine of up to $200,000 for an individual or $600,000 for a company, and the unsafe goods notices page gives the same maximums. Donated goods can also be the subject of a recall, so it is worth checking the <a href="https://www.productsafety.govt.nz/recalls" target="_blank" rel="noopener noreferrer">Product Safety recalls list</a> when baby and nursery items come in.</p>
+
+<h2>Second-Hand Electrical Appliances</h2>
+
+<p>Electrical goods follow their own rules. WorkSafe's guidance on <a href="https://www.worksafe.govt.nz/topic-and-industry/electricity/appliances-and-fittings/second-hand-appliances/" target="_blank" rel="noopener noreferrer">second-hand appliances</a> refers to regulation 80 of the Electricity (Safety) Regulations 2010 and says a second-hand electrical appliance cannot be sold or used unless it meets certain fundamental safety requirements. It describes two ways to show this: the appliance has been inspected and tested and carries a non-reusable, non-metallic tag showing who did the inspection and test and when, or it has been made incapable of connection (for example by removing the cord or plug) and carries a conspicuous warning label. The Commerce Commission's private-sales guidance adds that second-hand electrical appliances must be safe even when sold by a private seller.</p>
+
+<p>For many shops the practical options are to have donated appliances tested and tagged by a competent person before sale, to sell them disabled and labelled for parts, or to decline electrical donations altogether.</p>
+
+<h2>Consumer Guarantees</h2>
+
+<p>The Consumer Guarantees Act also matters. Consumer Protection's page on <a href="https://www.consumerprotection.govt.nz/general-help/common-consumer-issues/faulty-and-unsafe-products" target="_blank" rel="noopener noreferrer">faulty and unsafe products</a> says that when a business supplies a faulty or unsafe product, the customer can ask for it to be fixed under the Act, and that this applies to new or second-hand products. It also says private sales are not covered, that second-hand goods are more likely to show signs of use, and that a buyer who was specifically told about a fault when they bought the item cannot claim for that fault later. Clear labelling of known faults is good practice for any shop that sells used goods.</p>
+
+<h2>Where Insurance Fits</h2>
+
+<p>None of this replaces sorting, testing and a clear donations policy, but it affects how the shop should be insured. Points to raise with your insurer or broker include:</p>
+
+<ul>
+<li>Whether your public liability policy includes product liability for goods you sell, and whether it covers donated second-hand goods as well as new stock.</li>
+<li>Whether the policy describes your retail activity accurately, including online sales, markets and pop-up stalls.</li>
+<li>Whether statutory liability cover is in place and how it responds to an investigation under the Fair Trading Act. Ask specifically what it covers for fines and penalties, and what it covers for defence costs.</li>
+<li>How volunteers who sort, test and price goods are covered, both for injury and as people acting on the organisation's behalf. Our guide to <a href="/blog/volunteer-insurance-nz-what-acc-doesnt-cover/">volunteer insurance and ACC</a> covers the gap.</li>
+<li>Whether shop contents and stock are insured for their real replacement cost, including racking, fit-out and any donated stock you hold for sale.</li>
+</ul>
+
+<p>It also helps to write down a short donations policy covering which items the shop will not accept or will not sell, who checks baby and nursery items, how electrical items are handled, and how recalls are checked. Insurers often ask about risk management, and a written policy makes those conversations easier. If your shop runs as part of a wider fundraising programme, our guide to <a href="/blog/fundraising-food-stalls-food-act-rules/">food rules for fundraisers</a> covers the stalls that often run alongside it.</p>
+
+<h2>Get Your Shop's Cover Reviewed</h2>
+
+<p>charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including charities that run op shops and second-hand stores. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Commerce Commission, Selling goods privately and product safety standards guidance for household cots, baby walkers, children's nightwear and children's toys; Product Safety, Mandatory product safety standards, Unsafe goods notices and Recalls; WorkSafe, Second-hand appliances; Consumer Protection, Faulty and unsafe products. Checked 1 December 2026.</em></p>
+`,
+  },
+  {
+    slug: "holiday-programme-camp-insurance-oscar",
+    title: "Running a Holiday Programme or Camp: Approvals, Checks and Insurance",
+    excerpt: "OSCAR approval, Children's Act safety checks and the insurance questions to settle before your summer holiday programme or camp starts.",
+    date: "2026-12-01",
+    author: 'The CharityInsurance Crew',
+    readTime: "6 min read",
+    category: "Risk Management",
+    image: "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=1920&q=80",
+    content: `
+<p>The summer break is the busiest time of year for many community holiday programmes. Churches, sports clubs, community trusts, marae and youth groups run day programmes and camps so that children have somewhere safe to go while parents work. Some of these programmes are formally approved, others are informal, and their insurance often has not kept up with how they have grown. Before the first day of the programme is a good time to check approvals, people checks and cover.</p>
+
+<h2>OSCAR Approval: What It Is and Who Needs It</h2>
+
+<p>Out of School Care and Recreation (OSCAR) is the system for approving before school care, after school care, holiday programmes and camps. Te Kāhui Kāhu's <a href="https://tekahuikahu.govt.nz/resources/oscar" target="_blank" rel="noopener noreferrer">OSCAR resources page</a> describes OSCAR providers as delivering those services for children aged 5 to 13 who are enrolled and attending school, or up to 18 where the child is eligible for a Child Disability Allowance. It treats before school care, after school care, holiday programmes and camps as separate service types, and approved providers can apply to add a new site or service type.</p>
+
+<p>Approval matters mainly because of funding. Te Kāhui Kāhu states that a provider must be approved to receive OSCAR subsidy payments or grant funding, and that it cannot give any assurances about OSCAR services delivered by organisations that are not approved. Work and Income's <a href="https://www.workandincome.govt.nz/providers/childcare-and-oscar/types-of-childcare-available" target="_blank" rel="noopener noreferrer">guide to childcare assistance</a> explains that the OSCAR Subsidy is available to eligible caregivers whose child attends an approved OSCAR programme for at least 3 hours a week, with up to 50 hours a week paid during school holidays. A programme without approval cannot offer families that support.</p>
+
+<p>Te Kāhui Kāhu's <a href="https://tekahuikahu.govt.nz/accreditation/apply/index.html" target="_blank" rel="noopener noreferrer">accreditation application page</a> sets out the eligibility points. OSCAR programmes must receive income from parent or caregiver fees, operate between 6:30am and 7:00pm and be operational. Approval applies to each site, so a provider with several locations must list them all. Providers are approved under section 45 of the Social Security Regulations 2018. Where a programme runs camps or overnight stays outside those hours, Te Kāhui Kāhu also assesses it against the Outdoor Pursuits and Camp Programmes for Children and Young People specialist standard.</p>
+
+<p>Timing is the practical issue for summer. Work and Income's <a href="https://www.workandincome.govt.nz/providers/childcare-and-oscar/oscar-provider-registration" target="_blank" rel="noopener noreferrer">provider registration page</a> says applying for accreditation takes at least 3 months, and that a programme must be accredited before it can register with Work and Income to receive subsidy payments. A group that has not started the process will not have approval in place for this summer, but can plan for the next holiday period.</p>
+
+<h2>Grants and Their Conditions</h2>
+
+<p>Approved providers may also be eligible for OSCAR provider grants. Work and Income's <a href="https://www.workandincome.govt.nz/providers/childcare-and-oscar/oscar-provider-grants" target="_blank" rel="noopener noreferrer">OSCAR provider grants page</a> notes that applications were closed when we checked. It lists the eligibility conditions, including that holiday programmes must run at least 30 hours a week with an average of at least 10 children a day, and must operate for at least 4 weeks a year, with at least 1 of those weeks in each school holiday period. Grant and contract conditions can include requirements about safety and insurance, so read any funding agreement alongside your policy.</p>
+
+<h2>Safety Checking Under the Children's Act</h2>
+
+<p>The Children's Act 2014 requires safety checks for some people who work with children. Oranga Tamariki's <a href="https://www.orangatamariki.govt.nz/working-with-children/childrens-act-requirements/safety-checking/" target="_blank" rel="noopener noreferrer">safety checking guidance</a> says organisations that receive government money to provide regulated services to tamariki must safety check anyone they pay to work with tamariki, and any unpaid volunteers who are volunteering as part of an educational or vocational training course. The roles it lists include providers of services approved under legislation to work with tamariki.</p>
+
+<p>A safety check includes a police vet, confirmation of identity, an interview, a check of referees and any professional registrations, and a risk assessment, and it must be updated every 3 years. Oranga Tamariki states that the requirements do not apply to volunteers who are not volunteering as part of a training course, or to organisations that do not receive government funding. That does not mean volunteers should go unchecked. It means the organisation's own vetting policy decides how they are checked, and insurers will ask what that policy is.</p>
+
+<h2>What Insurers Will Want to Know</h2>
+
+<p>A holiday programme changes an organisation's risk profile, even if it only runs for a few weeks. Before the programme starts, tell your insurer or broker what you are doing and work through these questions:</p>
+
+<ul>
+<li>Is the programme described in your public liability policy? A policy arranged for a hall, a church service or a weekly club night may not contemplate full days of supervised care for other people's children.</li>
+<li>How does your liability cover respond to abuse allegations? Some policies exclude them or apply a lower limit, and these claims can be made many years after the event, so the wording in force at the time matters.</li>
+<li>Are trips, swimming, water activities, overnight camps and any outdoor pursuits covered, and do any need to be declared or approved first? If you use an external activity provider, check what their insurance covers and what yours still needs to cover.</li>
+<li>If you are using a school, hall or marae under a hire agreement, what liability limit and indemnities does the agreement require from you? Our guide to <a href="/blog/hiring-out-community-hall-insurance/">hall hire and insurance</a> looks at the same agreements from the owner's side.</li>
+<li>How are staff and volunteers covered for injury, and how are volunteer drivers covered if they use their own cars? See our guides to <a href="/blog/volunteer-insurance-nz-what-acc-doesnt-cover/">volunteer insurance and ACC</a> and <a href="/blog/volunteer-drivers-own-cars-insurance/">volunteer drivers</a>.</li>
+<li>How is children's personal information protected? Enrolment forms often hold medical details, custody arrangements and emergency contacts, and a lost laptop or hacked booking system is a privacy incident. Our article on <a href="/blog/nz-charity-privacy-breach-what-to-do/">privacy breaches</a> explains the reporting rules.</li>
+<li>If the programme is run by the organisation's board or committee, does your trustee liability cover respond to claims about governance decisions such as staffing, vetting and supervision ratios?</li>
+</ul>
+
+<p>Health and safety duties also apply to programmes with paid staff and volunteer workers. Our article on <a href="/blog/health-and-safety-law-changes-volunteer-groups/">health and safety law for volunteer groups</a> covers how those duties work for community organisations.</p>
+
+<h2>A Short Pre-Programme Checklist</h2>
+
+<ul>
+<li>Confirm whether the programme is OSCAR approved, and if not, whether you want to apply for future holiday periods.</li>
+<li>Confirm which people need Children's Act safety checks and that they are current, and record how volunteers are vetted.</li>
+<li>Write down supervision ratios, sign-in and collection procedures, and an emergency plan for each venue and trip.</li>
+<li>Send your insurer a description of the programme, including activities, venues, transport and numbers.</li>
+<li>Read every hire agreement and funding agreement for insurance and indemnity clauses.</li>
+</ul>
+
+<h2>Get Your Programme Covered</h2>
+
+<p>charityinsurance.co.nz passes enquiries to Registered Financial Service Providers who place cover for not-for-profit organisations, including churches, clubs and trusts that run holiday programmes and camps. Get a Quote and a specialist will be in touch within one business day.</p>
+
+<p><em>Sources: Te Kāhui Kāhu, OSCAR resources and Gaining accreditation or approval; Work and Income, Types of childcare assistance available, Register as an approved OSCAR provider and OSCAR provider grants; Oranga Tamariki, Safety checking. Checked 1 December 2026.</em></p>
 `,
   },
 ];
